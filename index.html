@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>VEMPIRE — Lavish Gangwar | Cybersecurity Researcher & Web Pentester</title>
-<meta name="description" content="Lavish Gangwar (Vempire) — cybersecurity researcher and web pentester from India. OWASP Top 10, CORS misconfigurations, subdomain takeover, XSS automation. Builder of cors-hunter and takeover-check: zero-dependency, fully tested open-source security tools.">
+<meta name="description" content="Lavish Gangwar (Vempire) — cybersecurity researcher, web pentester and offensive security practitioner from India. OWASP Top 10, CORS misconfigurations, subdomain takeover, XSS automation, AI agents. Builder of cors-hunter and takeover-check: zero-dependency, fully tested open-source security tools.">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0a0b0f">
 <meta property="og:title" content="VEMPIRE — Lavish Gangwar">
@@ -54,7 +54,7 @@
     <p class="hero-eyebrow reveal"><span class="prompt">$</span> whoami <span class="cursor" aria-hidden="true">▌</span></p>
     <h1 class="hero-name reveal">Lavish Gangwar</h1>
     <p class="hero-alias reveal">a.k.a. <span class="alias">VEMPIRE</span></p>
-    <p class="hero-role reveal">Cybersecurity Researcher <span class="sep">/</span> Web Pentester <span class="sep">/</span> Security Automation</p>
+    <p class="hero-role reveal">Cybersecurity Researcher <span class="sep">/</span> Web Pentester <span class="sep">/</span> Offensive Security</p>
     <p class="hero-lede reveal">
       I hunt the flaws browsers and DNS quietly trust — CORS misconfigurations, dangling
       subdomains, XSS — and I build the open-source tools that automate the checks.
@@ -71,8 +71,8 @@
         <span class="stat-label">public open-source repositories on GitHub</span>
       </li>
       <li class="stat glass">
-        <span class="stat-value"><span class="count" data-count="360">360</span></span>
-        <span class="stat-label">automated tests across the toolkit</span>
+        <span class="stat-value"><span class="count" data-count="480">480</span></span>
+        <span class="stat-label">automated tests passing across my own repos (29 Nov 2026)</span>
       </li>
       <li class="stat glass">
         <span class="stat-value"><span class="count" data-count="15">15</span></span>
@@ -154,7 +154,7 @@ test_verify_report</pre>
       <li class="flag-card glass tilt reveal" data-tilt>
         <div class="flag-head">
           <span class="flag-tag">CORS · browser trust</span>
-          <span class="flag-tests">33 tests</span>
+          <span class="flag-tests">35 tests</span>
         </div>
         <h3><a href="https://github.com/MrVempiree/cors-hunter" rel="noopener noreferrer">cors-hunter</a></h3>
         <p>A CORS misconfiguration scanner for authorised web security testing. Six targeted checks — arbitrary origin reflection, trusted <em>null</em> origins, wildcard-with-credentials, whole-subdomain trust, lookalike-domain trust and broken preflight handling — each finding explained with request/response evidence and a concrete fix. Terminal, JSON and Markdown reports, with CI-friendly exit codes.</p>
@@ -163,7 +163,7 @@ test_verify_report</pre>
       <li class="flag-card glass tilt reveal" data-tilt>
         <div class="flag-head">
           <span class="flag-tag red">DNS · subdomain takeover</span>
-          <span class="flag-tests">33 tests · 15 fingerprints</span>
+          <span class="flag-tests">36 tests · 15 fingerprints</span>
         </div>
         <h3><a href="https://github.com/MrVempiree/takeover-check" rel="noopener noreferrer">takeover-check</a></h3>
         <p>A subdomain takeover fingerprint checker. It resolves CNAMEs, matches them against 15 well-known services — GitHub Pages, Heroku, S3, Azure, Netlify, Shopify and more — and classifies every subdomain as vulnerable, claimed or unknown, always with the evidence that produced the verdict. The tool never guesses.</p>
@@ -175,12 +175,12 @@ test_verify_report</pre>
     <ul class="mini-grid">
       <li class="mini-card glass reveal">
         <h4><a href="https://github.com/MrVempiree/web-security-labs" rel="noopener noreferrer">web-security-labs</a></h4>
-        <p>Hands-on web security labs for practising the OWASP Top 10.</p>
+        <p>Hands-on web security labs for practising the OWASP Top 10 — vulnerable + secure pairs, 65/65 tests passing, zero runtime dependencies.</p>
         <span class="mini-meta">Labs · OWASP Top 10</span>
       </li>
       <li class="mini-card glass reveal">
         <h4><a href="https://github.com/MrVempiree/vulnledger" rel="noopener noreferrer">vulnledger</a></h4>
-        <p>A ledger for recording and tracking vulnerabilities.</p>
+        <p>Self-hostable platform to import, prioritise, assign, track and export findings. API + web, end-to-end verified.</p>
         <span class="mini-meta">Tracking</span>
       </li>
       <li class="mini-card glass reveal">
@@ -195,7 +195,7 @@ test_verify_report</pre>
       </li>
       <li class="mini-card glass reveal">
         <h4><a href="https://github.com/MrVempiree/Aureluis-Ai" rel="noopener noreferrer">Aureluis-Ai</a></h4>
-        <p>Artificial-intelligence project work.</p>
+        <p>Multi-provider Telegram AI assistant — Gemini → Groq → OpenRouter fallback, code returned as files. 26/26 tests passing, typecheck clean.</p>
         <span class="mini-meta">AI</span>
       </li>
       <li class="mini-card glass reveal">
@@ -312,7 +312,7 @@ test_verify_report</pre>
       <div class="skill-card glass tilt reveal" data-tilt>
         <h3>Web Application Security</h3>
         <ul class="chips">
-          <li>OWASP Top 10</li><li>Web penetration testing</li><li>CORS misconfigurations</li>
+          <li>OWASP Top 10</li><li>Web penetration testing</li><li>Offensive security</li><li>CORS misconfigurations</li>
           <li>XSS</li><li>Subdomain takeover</li><li>Dangling DNS</li>
         </ul>
       </div>
@@ -320,7 +320,7 @@ test_verify_report</pre>
         <h3>Security Automation</h3>
         <ul class="chips">
           <li>Python tooling</li><li>Zero-dependency CLIs</li><li>Unit-tested engines</li>
-          <li>CI pipelines</li><li>Fingerprint datasets</li><li>JSON &amp; Markdown reporting</li>
+          <li>Reproducible test runs</li><li>Fingerprint datasets</li><li>JSON &amp; Markdown reporting</li>
         </ul>
       </div>
       <div class="skill-card glass tilt reveal" data-tilt>
@@ -328,6 +328,13 @@ test_verify_report</pre>
         <ul class="chips">
           <li>Burp Suite</li><li>Git &amp; GitHub</li><li>Evidence-first reporting</li>
           <li>Open-source collaboration</li><li>Authorised testing only</li>
+        </ul>
+      </div>
+      <div class="skill-card glass tilt reveal" data-tilt>
+        <h3>AI Development</h3>
+        <ul class="chips">
+          <li>AI applications</li><li>AI agents &amp; automation</li><li>Prompt engineering</li>
+          <li>Multi-provider fallback</li><li>Telegram bots</li>
         </ul>
       </div>
     </div>
@@ -398,3 +405,4 @@ test_verify_report</pre>
 <script src="assets/main.js" defer></script>
 </body>
 </html>
+

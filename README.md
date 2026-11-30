@@ -28,6 +28,11 @@ zero-dependency tools, full test suites. Test. Verify. Report.
   Every subdomain is classified as vulnerable, claimed or unknown, always
   with the evidence that produced the verdict. Zero dependencies, fully
   unit-tested.
+- [ClipForge](https://github.com/MrVempiree/ClipForge) — quality-first
+  AI-agent skill for long-form to short-form video clipping: 11-stage
+  pipeline, editorial scoring, ffmpeg rendering, captions, audio
+  enhancement and automated quality control. 49/49 unit tests + 20/20
+  self-test checks, verified 30 Nov 2026.
 
 More on GitHub: https://github.com/MrVempiree?tab=repositories
 
@@ -38,7 +43,7 @@ What the repositories above demonstrate:
 - **Web application security** — OWASP Top 10, web penetration testing,
   CORS misconfigurations, XSS, subdomain takeover, dangling DNS.
 - **Security automation** — Python tooling, zero-dependency CLIs,
-  unit-tested engines, CI pipelines, fingerprint datasets, JSON and
+  unit-tested engines, reproducible test runs, fingerprint datasets, JSON and
   Markdown reporting.
 - **AI application development** — TypeScript, AI agents and automation
   (Aureluis-Ai).

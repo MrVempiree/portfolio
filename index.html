@@ -67,12 +67,12 @@
 
     <ul class="stats reveal" aria-label="Key numbers">
       <li class="stat glass">
-        <span class="stat-value"><span class="count" data-count="30">30</span></span>
+        <span class="stat-value"><span class="count" data-count="29">29</span></span>
         <span class="stat-label">public open-source repositories on GitHub</span>
       </li>
       <li class="stat glass">
-        <span class="stat-value"><span class="count" data-count="480">480</span></span>
-        <span class="stat-label">automated tests passing across my own repos (29 Nov 2026)</span>
+        <span class="stat-value"><span class="count" data-count="524">524</span></span>
+        <span class="stat-label">automated tests passing across my own repos (29–30 Nov 2026)</span>
       </li>
       <li class="stat glass">
         <span class="stat-value"><span class="count" data-count="15">15</span></span>
@@ -134,7 +134,7 @@ vempire — cybersecurity researcher, India (remote)
 $ ls toolkit/
 cors-hunter  takeover-check  web-security-labs  + more
 $ ./status --now
-[github] 30 public repos — Quickdraw · YOLO earned
+[github] 29 public repos — Quickdraw · YOLO earned
 $ echo $MODE
 test_verify_report</pre>
         </noscript>
@@ -148,13 +148,13 @@ test_verify_report</pre>
   <div class="wrap">
     <p class="section-tag reveal">// 02 — the toolkit</p>
     <h2 class="section-title reveal">Tools that <span class="red">prove it</span></h2>
-    <p class="section-lede reveal">Two flagship scanners lead the shelf — both zero-dependency Python, both fully unit-tested offline, both reporting evidence and remediation for every verdict. Authorised use only, always.</p>
+    <p class="section-lede reveal">Flagship tools lead the shelf — two zero-dependency Python scanners, both fully unit-tested offline and reporting evidence and remediation for every verdict, plus an AI-agent skill that turns long-form video into short clips. Authorised use only, always.</p>
 
     <ul class="flagship-grid">
       <li class="flag-card glass tilt reveal" data-tilt>
         <div class="flag-head">
           <span class="flag-tag">CORS · browser trust</span>
-          <span class="flag-tests">35 tests</span>
+          <span class="flag-tests">33 tests</span>
         </div>
         <h3><a href="https://github.com/MrVempiree/cors-hunter" rel="noopener noreferrer">cors-hunter</a></h3>
         <p>A CORS misconfiguration scanner for authorised web security testing. Six targeted checks — arbitrary origin reflection, trusted <em>null</em> origins, wildcard-with-credentials, whole-subdomain trust, lookalike-domain trust and broken preflight handling — each finding explained with request/response evidence and a concrete fix. Terminal, JSON and Markdown reports, with CI-friendly exit codes.</p>
@@ -163,11 +163,20 @@ test_verify_report</pre>
       <li class="flag-card glass tilt reveal" data-tilt>
         <div class="flag-head">
           <span class="flag-tag red">DNS · subdomain takeover</span>
-          <span class="flag-tests">36 tests · 15 fingerprints</span>
+          <span class="flag-tests">33 tests · 15 fingerprints</span>
         </div>
         <h3><a href="https://github.com/MrVempiree/takeover-check" rel="noopener noreferrer">takeover-check</a></h3>
         <p>A subdomain takeover fingerprint checker. It resolves CNAMEs, matches them against 15 well-known services — GitHub Pages, Heroku, S3, Azure, Netlify, Shopify and more — and classifies every subdomain as vulnerable, claimed or unknown, always with the evidence that produced the verdict. The tool never guesses.</p>
         <a class="flag-link" href="https://github.com/MrVempiree/takeover-check" rel="noopener noreferrer">github.com/MrVempiree/takeover-check ↗</a>
+      </li>
+      <li class="flag-card glass tilt reveal" data-tilt>
+        <div class="flag-head">
+          <span class="flag-tag">AI skill · video</span>
+          <span class="flag-tests">49 tests + 20 self-test checks</span>
+        </div>
+        <h3><a href="https://github.com/MrVempiree/ClipForge" rel="noopener noreferrer">ClipForge</a></h3>
+        <p>Quality-first AI-agent skill for intelligent long-form to short-form video clipping — an 11-stage pipeline with editorial scoring, ffmpeg rendering, captions, audio enhancement and automated quality control. 49/49 unit tests + 20/20 self-test checks, verified 30 Nov 2026.</p>
+        <a class="flag-link" href="https://github.com/MrVempiree/ClipForge" rel="noopener noreferrer">github.com/MrVempiree/ClipForge ↗</a>
       </li>
     </ul>
 
@@ -182,16 +191,6 @@ test_verify_report</pre>
         <h4><a href="https://github.com/MrVempiree/vulnledger" rel="noopener noreferrer">vulnledger</a></h4>
         <p>Self-hostable platform to import, prioritise, assign, track and export findings. API + web, end-to-end verified.</p>
         <span class="mini-meta">Tracking</span>
-      </li>
-      <li class="mini-card glass reveal">
-        <h4><a href="https://github.com/MrVempiree/ValnScanner" rel="noopener noreferrer">ValnScanner</a></h4>
-        <p>Vulnerability scanner.</p>
-        <span class="mini-meta">Scanner</span>
-      </li>
-      <li class="mini-card glass reveal">
-        <h4><a href="https://github.com/MrVempiree/XXS-AUTOMATION" rel="noopener noreferrer">XXS-AUTOMATION</a></h4>
-        <p>Automation for XSS testing workflows.</p>
-        <span class="mini-meta">XSS · Automation</span>
       </li>
       <li class="mini-card glass reveal">
         <h4><a href="https://github.com/MrVempiree/Aureluis-Ai" rel="noopener noreferrer">Aureluis-Ai</a></h4>
@@ -295,7 +294,7 @@ test_verify_report</pre>
       </li>
       <li class="mini-card glass mini-more reveal">
         <h4><a href="https://github.com/MrVempiree?tab=repositories" rel="noopener noreferrer">All repositories</a></h4>
-        <p>Thirty public repositories — scanners, labs, browser tools and experiments, all open source on GitHub.</p>
+        <p>Twenty-nine public repositories — scanners, labs, browser tools and experiments, all open source on GitHub.</p>
         <span class="mini-meta">Browse all repositories ↗</span>
       </li>
     </ul>

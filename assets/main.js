@@ -48,7 +48,11 @@
 
   /* ---------------- animated counters ---------------- */
   function animateCount(el) {
-    var target = parseInt(el.getAttribute("data-count"), 10) || 0;
+    var raw = el.getAttribute("data-count");
+    var target = parseInt(raw, 10);
+    /* A non-numeric data-count (e.g. a placeholder awaiting a verified
+       total) must never animate to a fabricated 0 — leave the text as-is. */
+    if (isNaN(target)) { return; }
     if (reduced) { el.textContent = target.toLocaleString("en-US"); return; }
     var dur = 1300, t0 = null;
     function step(ts) {

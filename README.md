@@ -36,6 +36,30 @@ lightweight tools, full test suites. Test. Verify. Report.
 
 More on GitHub: https://github.com/MrVempiree?tab=repositories
 
+## New — December 2026
+
+Six new tools, shipped December 2026:
+
+- [bundle-secrets](https://github.com/MrVempiree/bundle-secrets) — find
+  hardcoded API secrets in shipped JavaScript bundles, and prove which ones
+  the app actually uses.
+- [mcp-vuln-scan](https://github.com/MrVempiree/mcp-vuln-scan) — live
+  security scanner for MCP servers: prompt injection, tool poisoning,
+  secret leaks and unsafe tools, tested against the running server.
+- [jailbreak-harness](https://github.com/MrVempiree/jailbreak-harness) —
+  red-team harness for LLM apps: run categorised jailbreak and
+  prompt-injection campaigns against any OpenAI-compatible endpoint and get
+  a graded report.
+- [api-bola-scan](https://github.com/MrVempiree/api-bola-scan) — API
+  security tester: finds BOLA/IDOR, broken auth and excessive data exposure
+  with safe unauthenticated probes.
+- [tlsgrade](https://github.com/MrVempiree/tlsgrade) — grade any site's TLS
+  and security headers A–F: live handshake analysis, CSP parsing, cookie
+  flags, exact fixes.
+- [bounty-recon-kit](https://github.com/MrVempiree/bounty-recon-kit) —
+  bug-bounty recon pipeline: subdomains, live hosts, tech detection and
+  redirect-param discovery in one CLI.
+
 ## Skills
 
 What the repositories above demonstrate:

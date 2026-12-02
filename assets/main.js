@@ -102,7 +102,7 @@
     "$ ls toolkit/",
     "cors-hunter  takeover-check  web-security-labs  + more",
     "$ ./status --now",
-    "[github] 34 public repos — Pull Shark · Quickdraw · YOLO",
+    "[github] 40 public repos — Pull Shark · Quickdraw · YOLO",
     "$ echo $MODE",
     "test_verify_report"
   ];

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>VEMPIRE — Lavish Gangwar | Cybersecurity Researcher & Web Pentester</title>
-<meta name="description" content="Lavish Gangwar (Vempire) — cybersecurity researcher, web pentester and offensive security practitioner from India. OWASP Top 10, CORS misconfigurations, subdomain takeover, XSS automation, AI agents. Builder of cors-hunter and takeover-check: zero-dependency, fully tested open-source security tools.">
+<meta name="description" content="Lavish Gangwar (Vempire) — cybersecurity researcher, web pentester and offensive security practitioner from India. OWASP Top 10, CORS misconfigurations, subdomain takeover, XSS automation, AI agents. Builder of cors-hunter and takeover-check: lightweight, fully tested open-source security tools.">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0a0b0f">
 <meta property="og:title" content="VEMPIRE — Lavish Gangwar">
@@ -58,7 +58,7 @@
     <p class="hero-lede reveal">
       I hunt the flaws browsers and DNS quietly trust — CORS misconfigurations, dangling
       subdomains, XSS — and I build the open-source tools that automate the checks.
-      <strong>Zero-dependency tools. Full test suites. Test. Verify. Report.</strong>
+      <strong>Lightweight tools. Full test suites. Test. Verify. Report.</strong>
     </p>
     <div class="cta-row reveal">
       <a class="btn btn-primary" href="#projects">Explore the toolkit <span aria-hidden="true">→</span></a>
@@ -79,8 +79,8 @@
         <span class="stat-label">subdomain-takeover service fingerprints</span>
       </li>
       <li class="stat glass">
-        <span class="stat-value"><span class="count" data-count="2">2</span></span>
-        <span class="stat-label">GitHub achievements live — Quickdraw &amp; YOLO</span>
+        <span class="stat-value"><span class="count" data-count="3">3</span></span>
+        <span class="stat-label">GitHub achievements live — Pull Shark, Quickdraw &amp; YOLO</span>
       </li>
     </ul>
   </div>
@@ -108,7 +108,8 @@
           When a manual check proves itself, I automate it. My flagship tools —
           <a href="https://github.com/MrVempiree/cors-hunter" rel="noopener noreferrer">cors-hunter</a> and
           <a href="https://github.com/MrVempiree/takeover-check" rel="noopener noreferrer">takeover-check</a> —
-          are zero-dependency Python, with the detection engines fully unit-tested offline and
+          are lightweight Python — cors-hunter zero-dependency, takeover-check one dependency
+          (dnspython) — with the detection engines fully unit-tested offline and
           every verdict backed by evidence and a remediation. I also maintain
           <a href="https://github.com/MrVempiree/web-security-labs" rel="noopener noreferrer">web-security-labs</a>
           and contribute to other researchers' projects, including a pull request adding
@@ -134,7 +135,7 @@ vempire — cybersecurity researcher, India (remote)
 $ ls toolkit/
 cors-hunter  takeover-check  web-security-labs  + more
 $ ./status --now
-[github] 34 public repos — Quickdraw · YOLO earned
+[github] 34 public repos — Pull Shark · Quickdraw · YOLO earned
 $ echo $MODE
 test_verify_report</pre>
         </noscript>
@@ -148,22 +149,22 @@ test_verify_report</pre>
   <div class="wrap">
     <p class="section-tag reveal">// 02 — the toolkit</p>
     <h2 class="section-title reveal">Tools that <span class="red">prove it</span></h2>
-    <p class="section-lede reveal">Flagship tools lead the shelf — two zero-dependency Python scanners, both fully unit-tested offline and reporting evidence and remediation for every verdict, plus an AI-agent skill that turns long-form video into short clips. Authorised use only, always.</p>
+    <p class="section-lede reveal">Flagship tools lead the shelf — two lightweight Python scanners, cors-hunter zero-dependency and takeover-check one dependency (dnspython), both fully unit-tested offline and reporting evidence and remediation for every verdict, plus an AI-agent skill that turns long-form video into short clips. Authorised use only, always.</p>
 
     <ul class="flagship-grid">
       <li class="flag-card glass tilt reveal" data-tilt>
         <div class="flag-head">
           <span class="flag-tag">CORS · browser trust</span>
-          <span class="flag-tests">33 tests</span>
+          <span class="flag-tests">40 tests</span>
         </div>
         <h3><a href="https://github.com/MrVempiree/cors-hunter" rel="noopener noreferrer">cors-hunter</a></h3>
-        <p>A CORS misconfiguration scanner for authorised web security testing. Six targeted checks — arbitrary origin reflection, trusted <em>null</em> origins, wildcard-with-credentials, whole-subdomain trust, lookalike-domain trust and broken preflight handling — each finding explained with request/response evidence and a concrete fix. Terminal, JSON and Markdown reports, with CI-friendly exit codes.</p>
+        <p>A CORS misconfiguration scanner for authorised web security testing. Seven targeted checks — arbitrary origin reflection, trusted <em>null</em> origins, wildcard-with-credentials, whole-subdomain trust, lookalike-domain trust, broken preflight handling and dynamic origin reflection without <em>Vary: Origin</em> — each finding explained with request/response evidence and a concrete fix. Terminal, JSON and Markdown reports, with CI-friendly exit codes.</p>
         <a class="flag-link" href="https://github.com/MrVempiree/cors-hunter" rel="noopener noreferrer">github.com/MrVempiree/cors-hunter ↗</a>
       </li>
       <li class="flag-card glass tilt reveal" data-tilt>
         <div class="flag-head">
           <span class="flag-tag red">DNS · subdomain takeover</span>
-          <span class="flag-tests">33 tests · 15 fingerprints</span>
+          <span class="flag-tests">40 tests · 15 fingerprints</span>
         </div>
         <h3><a href="https://github.com/MrVempiree/takeover-check" rel="noopener noreferrer">takeover-check</a></h3>
         <p>A subdomain takeover fingerprint checker. It resolves CNAMEs, matches them against 15 well-known services — GitHub Pages, Heroku, S3, Azure, Netlify, Shopify and more — and classifies every subdomain as vulnerable, claimed or unknown, always with the evidence that produced the verdict. The tool never guesses.</p>
@@ -318,7 +319,7 @@ test_verify_report</pre>
       <div class="skill-card glass tilt reveal" data-tilt>
         <h3>Security Automation</h3>
         <ul class="chips">
-          <li>Python tooling</li><li>Zero-dependency CLIs</li><li>Unit-tested engines</li>
+          <li>Python tooling</li><li>Lightweight CLIs</li><li>Unit-tested engines</li>
           <li>Reproducible test runs</li><li>Fingerprint datasets</li><li>JSON &amp; Markdown reporting</li>
         </ul>
       </div>
@@ -345,9 +346,15 @@ test_verify_report</pre>
   <div class="wrap">
     <p class="section-tag reveal">// 04 — achievements</p>
     <h2 class="section-title reveal">Earned, <span class="red">not decorated</span></h2>
-    <p class="section-lede reveal">GitHub achievements are unlocked by doing the work, in public. Both of these are live on the profile.</p>
+    <p class="section-lede reveal">GitHub achievements are unlocked by doing the work, in public. All three of these are live on the profile.</p>
 
     <div class="achieve-grid">
+      <article class="achieve-card glass tilt reveal" data-tilt>
+        <p class="achieve-badge">GitHub Achievement</p>
+        <h3>Pull Shark</h3>
+        <p>Merged pull requests in the open — live on the profile.</p>
+        <a class="flag-link" href="https://github.com/MrVempiree" rel="noopener noreferrer">See it on GitHub ↗</a>
+      </article>
       <article class="achieve-card glass tilt reveal" data-tilt>
         <p class="achieve-badge">GitHub Achievement</p>
         <h3>Quickdraw</h3>
@@ -378,7 +385,6 @@ test_verify_report</pre>
     <p class="section-lede reveal">Based in India, open to remote work. Security research, tooling collaboration, or a good web-security conversation — the channels below reach me directly. There is no form and no funnel.</p>
     <ul class="social-grid reveal">
       <li><a class="social-card glass tilt" data-tilt href="https://github.com/MrVempiree" rel="noopener noreferrer"><span class="social-name">GitHub</span><span class="social-handle">MrVempiree</span></a></li>
-      <li><a class="social-card glass tilt" data-tilt href="https://www.linkedin.com/in/mrvempiree" rel="noopener noreferrer"><span class="social-name">LinkedIn</span><span class="social-handle">mrvempiree</span></a></li>
       <li><a class="social-card glass tilt" data-tilt href="https://www.fiverr.com/mrvempiree" rel="noopener noreferrer"><span class="social-name">Fiverr</span><span class="social-handle">mrvempiree</span></a></li>
     </ul>
     <div class="enquiry-note glass reveal">
@@ -395,7 +401,6 @@ test_verify_report</pre>
     <p>Lavish Gangwar — cybersecurity researcher &amp; web pentester, India (open to remote).</p>
     <p class="footer-links">
       <a href="https://github.com/MrVempiree" rel="noopener noreferrer">GitHub</a> ·
-      <a href="https://www.linkedin.com/in/mrvempiree" rel="noopener noreferrer">LinkedIn</a> ·
       <a href="https://www.fiverr.com/mrvempiree" rel="noopener noreferrer">Fiverr</a>
     </p>
     <p class="footer-fine">Open-source security tools, built in the open. No telemetry, no tracking, no accounts on this site.</p>

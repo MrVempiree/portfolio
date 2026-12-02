@@ -11,7 +11,7 @@ My ground is the OWASP Top 10 — the flaws that hide in how browsers trust
 origins, how DNS records outlive the services they point at, and how input
 becomes code. CORS misconfigurations, subdomain takeover and XSS are where
 I spend most of my time. When a manual check proves itself, I automate it:
-zero-dependency tools, full test suites. Test. Verify. Report.
+lightweight tools, full test suites. Test. Verify. Report.
 
 ## Flagship projects
 
@@ -20,14 +20,14 @@ zero-dependency tools, full test suites. Test. Verify. Report.
 - [Aureluis-Ai](https://github.com/MrVempiree/Aureluis-Ai) — Telegram AI
   assistant, built in TypeScript.
 - [cors-hunter](https://github.com/MrVempiree/cors-hunter) — a CORS
-  misconfiguration scanner for authorised web security testing. Six targeted
+  misconfiguration scanner for authorised web security testing. Seven targeted
   checks, with request/response evidence and a concrete fix for every
   finding. Zero dependencies, fully unit-tested.
 - [takeover-check](https://github.com/MrVempiree/takeover-check) — a
   subdomain takeover fingerprint checker covering 15 well-known services.
   Every subdomain is classified as vulnerable, claimed or unknown, always
-  with the evidence that produced the verdict. Zero dependencies, fully
-  unit-tested.
+  with the evidence that produced the verdict. One dependency (dnspython),
+  fully unit-tested.
 - [ClipForge](https://github.com/MrVempiree/ClipForge) — quality-first
   AI-agent skill for long-form to short-form video clipping: 11-stage
   pipeline, editorial scoring, ffmpeg rendering, captions, audio
@@ -42,7 +42,7 @@ What the repositories above demonstrate:
 
 - **Web application security** — OWASP Top 10, web penetration testing,
   CORS misconfigurations, XSS, subdomain takeover, dangling DNS.
-- **Security automation** — Python tooling, zero-dependency CLIs,
+- **Security automation** — Python tooling, lightweight CLIs,
   unit-tested engines, reproducible test runs, fingerprint datasets, JSON and
   Markdown reporting.
 - **AI application development** — TypeScript, AI agents and automation
@@ -59,7 +59,6 @@ folder with any static file server.
 ## Contact
 
 - GitHub: https://github.com/MrVempiree
-- LinkedIn: https://www.linkedin.com/in/mrvempiree
 - Email: mrvempiree@gmail.com
 
 ## License

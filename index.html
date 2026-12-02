@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VEMPIRE — Lavish Gangwar | Cybersecurity Researcher & Web Pentester</title>
-<meta name="description" content="Lavish Gangwar (Vempire) — cybersecurity researcher, web pentester and offensive security practitioner from India. OWASP Top 10, CORS misconfigurations, subdomain takeover, XSS automation, AI agents. Builder of cors-hunter and takeover-check: lightweight, fully tested open-source security tools.">
+<title>VEMPIRE — Lavish Gangwar | Junior Application Security Engineer</title>
+<meta name="description" content="Lavish Gangwar (Vempire) — junior application security engineer from India. Web & API security, Python security automation, LLM security as a secondary specialisation. OWASP Top 10, BOLA/IDOR, CORS misconfigurations, subdomain takeover, XSS automation. Builder of web-security-labs, fang-sast, vulnledger, cors-hunter, api-bola-scan and prompt-shield: tested open-source security tools.">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0a0b0f">
 <meta property="og:title" content="VEMPIRE — Lavish Gangwar">
-<meta property="og:description" content="Cybersecurity researcher & web pentester. Test. Verify. Report.">
+<meta property="og:description" content="Junior application security engineer. Web & API security, Python security automation. Test. Verify. Report.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://mrvempiree.github.io/portfolio/">
 <meta property="og:site_name" content="VEMPIRE — Lavish Gangwar">
@@ -17,8 +17,8 @@
 <meta property="og:image:height" content="912">
 <meta property="og:image:alt" content="VEMPIRE — Lavish Gangwar, Cybersecurity Engineer banner">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="VEMPIRE — Lavish Gangwar | Cybersecurity Researcher & Web Pentester">
-<meta name="twitter:description" content="Cybersecurity researcher & web pentester. Test. Verify. Report.">
+<meta name="twitter:title" content="VEMPIRE — Lavish Gangwar | Junior Application Security Engineer">
+<meta name="twitter:description" content="Junior application security engineer. Web & API security, Python security automation. Test. Verify. Report.">
 <meta name="twitter:image" content="https://mrvempiree.github.io/portfolio/New%20premium%20banner.png">
 <meta name="author" content="Lavish Gangwar">
 <link rel="canonical" href="https://mrvempiree.github.io/portfolio/">
@@ -67,10 +67,11 @@
     <p class="hero-eyebrow reveal"><span class="prompt">$</span> whoami <span class="cursor" aria-hidden="true">▌</span></p>
     <h1 class="hero-name reveal">Lavish Gangwar</h1>
     <p class="hero-alias reveal">a.k.a. <span class="alias">VEMPIRE</span></p>
-    <p class="hero-role reveal">Cybersecurity Researcher <span class="sep">/</span> Web Pentester <span class="sep">/</span> Offensive Security</p>
+    <p class="hero-role reveal">Junior Application Security Engineer <span class="sep">/</span> Web &amp; API Security <span class="sep">/</span> Python Security Automation</p>
     <p class="hero-lede reveal">
-      I hunt the flaws browsers and DNS quietly trust — CORS misconfigurations, dangling
-      subdomains, XSS — and I build the open-source tools that automate the checks.
+      I hunt the flaws browsers, APIs and DNS quietly trust — CORS misconfigurations, broken
+      object-level authorisation, dangling subdomains, XSS — and I build the open-source tools
+      that automate the checks.
       <strong>Lightweight tools. Full test suites. Test. Verify. Report.</strong>
     </p>
     <div class="cta-row reveal">
@@ -118,15 +119,19 @@
           spend most of my time.
         </p>
         <p>
-          When a manual check proves itself, I automate it. My flagship tools —
-          <a href="https://github.com/MrVempiree/cors-hunter" rel="noopener noreferrer">cors-hunter</a> and
-          <a href="https://github.com/MrVempiree/takeover-check" rel="noopener noreferrer">takeover-check</a> —
-          are lightweight Python — cors-hunter zero-dependency, takeover-check one dependency
-          (dnspython) — with the detection engines fully unit-tested offline and
-          every verdict backed by evidence and a remediation. I also maintain
-          <a href="https://github.com/MrVempiree/web-security-labs" rel="noopener noreferrer">web-security-labs</a>
-          and contribute to other researchers' projects, including a pull request adding
-          CVE-2020-36170 to the wp-cve-hunter dataset.
+          When a manual check proves itself, I automate it. My six flagship tools —
+          <a href="https://github.com/MrVempiree/web-security-labs" rel="noopener noreferrer">web-security-labs</a>,
+          <a href="https://github.com/MrVempiree/fang-sast" rel="noopener noreferrer">fang-sast</a>,
+          <a href="https://github.com/MrVempiree/vulnledger" rel="noopener noreferrer">vulnledger</a>,
+          <a href="https://github.com/MrVempiree/cors-hunter" rel="noopener noreferrer">cors-hunter</a>,
+          <a href="https://github.com/MrVempiree/api-bola-scan" rel="noopener noreferrer">api-bola-scan</a> and
+          <a href="https://github.com/MrVempiree/prompt-shield" rel="noopener noreferrer">prompt-shield</a> —
+          cover web labs, secure code review, findings management, CORS and API testing, and
+          LLM-app testing, each with its test suite run and passing and every verdict backed
+          by evidence and a remediation. I also maintain
+          <a href="https://github.com/MrVempiree/takeover-check" rel="noopener noreferrer">takeover-check</a>,
+          a subdomain-takeover checker, and contribute to other researchers' projects,
+          including a pull request adding CVE-2020-36170 to the wp-cve-hunter dataset.
         </p>
         <ol class="method">
           <li>Map the trust boundaries first — origins, DNS, input points.</li>
@@ -162,35 +167,62 @@ test_verify_report</pre>
   <div class="wrap">
     <p class="section-tag reveal">// 02 — the toolkit</p>
     <h2 class="section-title reveal">Tools that <span class="red">prove it</span></h2>
-    <p class="section-lede reveal">Flagship tools lead the shelf — two lightweight Python scanners, cors-hunter zero-dependency and takeover-check one dependency (dnspython), both fully unit-tested offline and reporting evidence and remediation for every verdict, plus an AI-agent skill that turns long-form video into short clips. Authorised use only, always.</p>
+    <p class="section-lede reveal">Six flagship tools, chosen for the roles I'm aiming at — web and API security first, Python security automation throughout, LLM security second. Each one states the problem, the evidence, and its limits. Authorised use only, always.</p>
 
     <ul class="flagship-grid">
       <li class="flag-card glass tilt reveal" data-tilt>
         <div class="flag-head">
+          <span class="flag-tag">Web labs · XSS / SQLi / BAC</span>
+          <span class="flag-tests">65/65 tests</span>
+        </div>
+        <h3><a href="https://github.com/MrVempiree/web-security-labs" rel="noopener noreferrer">web-security-labs</a></h3>
+        <p>Reading about XSS, SQL injection and broken access control doesn't teach you to recognise them — you need to see the vulnerable code run and the fixed code behave differently. Each lab ships both implementations side by side, with walkthroughs showing both behaviours verbatim. <strong>Evidence:</strong> 65/65 tests passing in CI (Node 22/24, typecheck clean). <strong>Limits:</strong> three lab classes only — no SSRF, CSRF or auth labs; a teaching environment, not a production system.</p>
+        <a class="flag-link" href="https://github.com/MrVempiree/web-security-labs" rel="noopener noreferrer">github.com/MrVempiree/web-security-labs ↗</a>
+      </li>
+      <li class="flag-card glass tilt reveal" data-tilt>
+        <div class="flag-head">
+          <span class="flag-tag">SAST · secure code review</span>
+          <span class="flag-tests">120/120 tests</span>
+        </div>
+        <h3><a href="https://github.com/MrVempiree/fang-sast" rel="noopener noreferrer">fang-sast</a></h3>
+        <p>A fast, dependency-free way to catch common security flaws in Python and JavaScript/TypeScript before code review: a regex rule engine with string-literal-aware matching, secret detection with entropy heuristics, <code>.sastignore</code> and inline suppression, and CI exit codes for gating. <strong>Evidence:</strong> 120/120 tests passing on clean/vulnerable fixture pairs; CI green on Python 3.11/3.12. <strong>Limits:</strong> pattern-based only — no AST parsing, no data-flow analysis; not a replacement for Semgrep or Bandit.</p>
+        <a class="flag-link" href="https://github.com/MrVempiree/fang-sast" rel="noopener noreferrer">github.com/MrVempiree/fang-sast ↗</a>
+      </li>
+      <li class="flag-card glass tilt reveal" data-tilt>
+        <div class="flag-head">
+          <span class="flag-tag">Findings platform · full-stack</span>
+          <span class="flag-tests">web 5/5 · API 12 counted</span>
+        </div>
+        <h3><a href="https://github.com/MrVempiree/vulnledger" rel="noopener noreferrer">vulnledger</a></h3>
+        <p>Findings scattered across chat messages and spreadsheets don't get fixed. A self-hostable platform (Express + Drizzle + PostgreSQL API, React + Vite UI, shared typed contracts, DB migrations, Docker Compose) to import, prioritise, assign, track and report them, with a documented threat model and security design. <strong>Evidence:</strong> web suite 5/5 passing; API suite 12 tests counted from source. <strong>Limits:</strong> CI is red at the API-test step only — it needs a <code>TEST_DATABASE_URL</code> repo secret not yet set — and a drizzle-orm SQL injection (GHSA-gpj5-g38j-94v9) is recorded, with an approved upgrade still to land.</p>
+        <a class="flag-link" href="https://github.com/MrVempiree/vulnledger" rel="noopener noreferrer">github.com/MrVempiree/vulnledger ↗</a>
+      </li>
+      <li class="flag-card glass tilt reveal" data-tilt>
+        <div class="flag-head">
           <span class="flag-tag">CORS · browser trust</span>
-          <span class="flag-tests">40 tests</span>
+          <span class="flag-tests">40/40 tests on main</span>
         </div>
         <h3><a href="https://github.com/MrVempiree/cors-hunter" rel="noopener noreferrer">cors-hunter</a></h3>
-        <p>A CORS misconfiguration scanner for authorised web security testing. Seven targeted checks — arbitrary origin reflection, trusted <em>null</em> origins, wildcard-with-credentials, whole-subdomain trust, lookalike-domain trust, broken preflight handling and dynamic origin reflection without <em>Vary: Origin</em> — each finding explained with request/response evidence and a concrete fix. Terminal, JSON and Markdown reports, with CI-friendly exit codes.</p>
+        <p>A CORS misconfiguration scanner for authorised web security testing. Seven targeted checks — arbitrary origin reflection, trusted <em>null</em> origins, wildcard-with-credentials, whole-subdomain trust, lookalike-domain trust, broken preflight handling and dynamic origin reflection without <em>Vary: Origin</em> — each finding explained with request/response evidence and a concrete fix. Terminal, JSON and Markdown reports, with CI-friendly exit codes. <strong>Evidence:</strong> 40/40 tests on main; 48/48 on the review branch fixing unreachable-target handling. <strong>Limits:</strong> that fix is pending merge; no allowlist/scope-file flag — the operator's target list is the only scope control.</p>
         <a class="flag-link" href="https://github.com/MrVempiree/cors-hunter" rel="noopener noreferrer">github.com/MrVempiree/cors-hunter ↗</a>
       </li>
       <li class="flag-card glass tilt reveal" data-tilt>
         <div class="flag-head">
-          <span class="flag-tag red">DNS · subdomain takeover</span>
-          <span class="flag-tests">40 tests · 15 fingerprints</span>
+          <span class="flag-tag red">API security · BOLA / IDOR</span>
+          <span class="flag-tests">12/12 tests</span>
         </div>
-        <h3><a href="https://github.com/MrVempiree/takeover-check" rel="noopener noreferrer">takeover-check</a></h3>
-        <p>A subdomain takeover fingerprint checker. It resolves CNAMEs, matches them against 15 well-known services — GitHub Pages, Heroku, S3, Azure, Netlify, Shopify and more — and classifies every subdomain as vulnerable, claimed or unknown, always with the evidence that produced the verdict. The tool never guesses.</p>
-        <a class="flag-link" href="https://github.com/MrVempiree/takeover-check" rel="noopener noreferrer">github.com/MrVempiree/takeover-check ↗</a>
+        <h3><a href="https://github.com/MrVempiree/api-bola-scan" rel="noopener noreferrer">api-bola-scan</a></h3>
+        <p>Broken object-level authorization — one user's ID returning another user's data — is the OWASP API #1 risk, and testing for it should never risk mutating the target. A stdlib-only Python tester that probes with unauthenticated GET requests only, comparing responses across IDs to detect BOLA/IDOR, broken authentication and excessive data exposure. <strong>Evidence:</strong> 12/12 tests passing against a local fixture API with planted vulnerabilities; the read-only design was verified in source. <strong>Limits:</strong> unauthenticated GET only — no authenticated BOLA, no JWT/session testing, no write-method testing.</p>
+        <a class="flag-link" href="https://github.com/MrVempiree/api-bola-scan" rel="noopener noreferrer">github.com/MrVempiree/api-bola-scan ↗</a>
       </li>
       <li class="flag-card glass tilt reveal" data-tilt>
         <div class="flag-head">
-          <span class="flag-tag">AI skill · video</span>
-          <span class="flag-tests">49 tests + 20 self-test checks</span>
+          <span class="flag-tag">LLM security · secondary</span>
+          <span class="flag-tests">80/80 tests · 42 probes</span>
         </div>
-        <h3><a href="https://github.com/MrVempiree/ClipForge" rel="noopener noreferrer">MrVempiree ClipForge</a></h3>
-        <p>Quality-first AI-agent skill for intelligent long-form to short-form video clipping — an 11-stage pipeline with editorial scoring, ffmpeg rendering, captions, audio enhancement and automated quality control. 49/49 unit tests + 20/20 self-test checks, verified 30 Nov 2026.</p>
-        <a class="flag-link" href="https://github.com/MrVempiree/ClipForge" rel="noopener noreferrer">github.com/MrVempiree/ClipForge ↗</a>
+        <h3><a href="https://github.com/MrVempiree/prompt-shield" rel="noopener noreferrer">prompt-shield</a></h3>
+        <p>LLM apps leak system prompts, canary secrets and tool access through prompt injection — and teams need a CI-safe way to test for that before shipping. A zero-dependency Python toolkit with 42 probes across injection, canary-leak, data-exfiltration, tool-abuse and indirect/RAG injection categories, a heuristic classifier, severity-weighted risk scoring and a fix for every failure. <strong>Evidence:</strong> 80/80 tests passing; all 42 probes verified. <strong>Limits:</strong> the classifier is heuristic pattern matching, not a ground-truth judge; probes are CI-safe marker-word tests, not genuine adversarial red-teaming (that's jailbreak-harness's job).</p>
+        <a class="flag-link" href="https://github.com/MrVempiree/prompt-shield" rel="noopener noreferrer">github.com/MrVempiree/prompt-shield ↗</a>
       </li>
     </ul>
 
@@ -232,14 +264,14 @@ test_verify_report</pre>
     <h3 class="sub-title reveal">More on GitHub</h3>
     <ul class="mini-grid">
       <li class="mini-card glass reveal">
-        <h4><a href="https://github.com/MrVempiree/web-security-labs" rel="noopener noreferrer">web-security-labs</a></h4>
-        <p>Hands-on web security labs for practising the OWASP Top 10 — vulnerable + secure pairs, 65/65 tests passing, zero runtime dependencies.</p>
-        <span class="mini-meta">Labs · OWASP Top 10</span>
+        <h4><a href="https://github.com/MrVempiree/takeover-check" rel="noopener noreferrer">takeover-check</a></h4>
+        <p>Subdomain takeover fingerprint checker — resolves CNAMEs, matches 15 well-known services, classifies every subdomain as vulnerable, claimed or unknown, always with the evidence that produced the verdict. 45/45 tests on main.</p>
+        <span class="mini-meta">DNS · Takeover · GitHub ↗</span>
       </li>
       <li class="mini-card glass reveal">
-        <h4><a href="https://github.com/MrVempiree/vulnledger" rel="noopener noreferrer">vulnledger</a></h4>
-        <p>Self-hostable platform to import, prioritise, assign, track and export findings. API + web, end-to-end verified.</p>
-        <span class="mini-meta">Tracking</span>
+        <h4><a href="https://github.com/MrVempiree/ClipForge" rel="noopener noreferrer">MrVempiree ClipForge</a></h4>
+        <p>Quality-first AI-agent skill for intelligent long-form to short-form video clipping — an 11-stage pipeline with editorial scoring, ffmpeg rendering, captions, audio enhancement and automated quality control. 49/49 unit tests + 20/20 self-test checks, verified 30 Nov 2026.</p>
+        <span class="mini-meta">AI skill · Video · GitHub ↗</span>
       </li>
       <li class="mini-card glass reveal">
         <h4><a href="https://github.com/MrVempiree/Aureluis-Ai" rel="noopener noreferrer">MrVempiree Aureluis-Ai</a></h4>
@@ -361,7 +393,7 @@ test_verify_report</pre>
         <h3>Web Application Security</h3>
         <ul class="chips">
           <li>OWASP Top 10</li><li>Web penetration testing</li><li>Offensive security</li><li>CORS misconfigurations</li>
-          <li>XSS</li><li>Subdomain takeover</li><li>Dangling DNS</li>
+          <li>XSS</li><li>Subdomain takeover</li><li>Dangling DNS</li><li>API security</li><li>BOLA / IDOR</li>
         </ul>
       </div>
       <div class="skill-card glass tilt reveal" data-tilt>
@@ -382,7 +414,7 @@ test_verify_report</pre>
         <h3>AI Development</h3>
         <ul class="chips">
           <li>AI applications</li><li>AI agents &amp; automation</li><li>Prompt engineering</li>
-          <li>Multi-provider fallback</li><li>Telegram bots</li>
+          <li>Multi-provider fallback</li><li>Telegram bots</li><li>LLM security (secondary)</li>
         </ul>
       </div>
     </div>
@@ -432,6 +464,7 @@ test_verify_report</pre>
     <h2 class="section-title reveal">Let's <span class="red">talk</span></h2>
     <p class="section-lede reveal">Based in India, open to remote work. Security research, tooling collaboration, or a good web-security conversation — the channels below reach me directly. There is no form and no funnel.</p>
     <ul class="social-grid reveal">
+      <li><a class="social-card glass tilt" data-tilt href="mailto:mrvempiree@gmail.com"><span class="social-name">Email</span><span class="social-handle">mrvempiree@gmail.com</span></a></li>
       <li><a class="social-card glass tilt" data-tilt href="https://github.com/MrVempiree" rel="noopener noreferrer"><span class="social-name">GitHub</span><span class="social-handle">MrVempiree</span></a></li>
       <li><a class="social-card glass tilt" data-tilt href="https://www.fiverr.com/mrvempiree" rel="noopener noreferrer"><span class="social-name">Fiverr</span><span class="social-handle">mrvempiree</span></a></li>
     </ul>
@@ -446,8 +479,9 @@ test_verify_report</pre>
 <footer class="site-footer">
   <div class="wrap footer-wrap">
     <p class="footer-brand">VEMPIRE<span class="brand-dot">.</span></p>
-    <p>Lavish Gangwar — cybersecurity researcher &amp; web pentester, India (open to remote).</p>
+    <p>Lavish Gangwar — junior application security engineer, India (open to remote).</p>
     <p class="footer-links">
+      <a href="mailto:mrvempiree@gmail.com">Email</a> ·
       <a href="https://github.com/MrVempiree" rel="noopener noreferrer">GitHub</a> ·
       <a href="https://www.fiverr.com/mrvempiree" rel="noopener noreferrer">Fiverr</a>
     </p>

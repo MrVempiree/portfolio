@@ -122,10 +122,10 @@
     return esc;
   }
   function typeTerm() {
-    if (reduced) { renderTerm(LINES, null); return; }
+    if (reduced) { renderTerm(LINES, null); term.removeAttribute("aria-hidden"); return; }
     var done = [], li = 0, ci = 0;
     (function tick() {
-      if (li >= LINES.length) { renderTerm(done, null); return; }
+      if (li >= LINES.length) { renderTerm(done, null); term.removeAttribute("aria-hidden"); return; }
       var line = LINES[li];
       var isCmd = line.charAt(0) === "$";
       ci += isCmd ? 1 : 3;

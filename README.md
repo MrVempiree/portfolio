@@ -28,10 +28,11 @@ security secondary):
   only — no AST or data-flow analysis.
 - [vulnledger](https://github.com/MrVempiree/vulnledger) — self-hostable
   vulnerability-findings platform: Express + Drizzle + PostgreSQL API,
-  React + Vite UI, Docker Compose. Web suite 5/5 passing; API suite 12
-  tests counted from source. CI is red at the API-test step only (missing
-  `TEST_DATABASE_URL` secret) and a drizzle-orm SQL injection
-  (GHSA-gpj5-g38j-94v9) is recorded with an approved upgrade still to land.
+  React + Vite UI, Docker Compose. Web suite 5/5 passing; API suite 12/12
+  passing in CI (Postgres service + migrations, `TEST_DATABASE_URL` set);
+  CI green on format, lint, typecheck, tests, build, audit and secret-scan.
+  A drizzle-orm SQL injection (GHSA-gpj5-g38j-94v9) is recorded with an
+  approved upgrade still to land.
 - [cors-hunter](https://github.com/MrVempiree/cors-hunter) — a CORS
   misconfiguration scanner for authorised web security testing. Seven targeted
   checks, with request/response evidence and a concrete fix for every

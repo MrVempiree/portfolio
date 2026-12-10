@@ -35,25 +35,24 @@ security secondary):
 - [cors-hunter](https://github.com/MrVempiree/cors-hunter) — a CORS
   misconfiguration scanner for authorised web security testing. Seven targeted
   checks, with request/response evidence and a concrete fix for every
-  finding. Zero dependencies, 40/40 tests on main (48/48 on the review
-  branch fixing unreachable-target handling).
+  finding. Zero dependencies, 48/48 tests on main.
 - [api-bola-scan](https://github.com/MrVempiree/api-bola-scan) — API
   security tester: finds BOLA/IDOR, broken auth and excessive data exposure
-  with safe unauthenticated GET probes only. 12/12 tests passing.
+  with safe unauthenticated GET probes only. 25/25 tests passing.
 - [prompt-shield](https://github.com/MrVempiree/prompt-shield) — LLM
   prompt-injection and jailbreak testing toolkit: 42 probes, canary leak
   detection, severity-weighted risk scoring, a fix for every failure.
   80/80 tests passing. Secondary specialisation.
 
 Supporting work: [takeover-check](https://github.com/MrVempiree/takeover-check)
-(subdomain-takeover checker, 45/45 tests on main),
+(subdomain-takeover checker, 49/49 tests on main),
 [Aureluis-Ai](https://github.com/MrVempiree/Aureluis-Ai) (Telegram AI
 assistant, built in TypeScript) and
 [ClipForge](https://github.com/MrVempiree/ClipForge) (AI-agent skill for
 long-form to short-form video clipping: 11-stage pipeline, editorial
 scoring, ffmpeg rendering, captions, audio enhancement and automated
-quality control. 49/49 unit tests + 20/20 self-test checks, verified
-30 Nov 2026).
+quality control. 50/50 unit tests + 20/20 self-test checks, verified
+10 Dec 2026).
 
 More on GitHub: https://github.com/MrVempiree?tab=repositories
 

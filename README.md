@@ -5,6 +5,13 @@ researcher and web pentester based in India, open to remote work.
 
 Live site: https://mrvempiree.github.io/portfolio/
 
+**662 tests passing across 14 of my own repos** — every suite executed and
+passing on 10 Dec 2026. External proof: [PR #1 adding CVE-2020-36170
+(Ultimate Member) to gravion-ux/wp-cve-hunter](https://github.com/gravion-ux/wp-cve-hunter/pull/1),
+merged upstream on 21 Nov 2026. Responsible disclosure: findings are
+reproduced first, then reported privately with evidence, impact and a
+suggested fix — authorised testing only.
+
 ## About
 
 My ground is the OWASP Top 10 — the flaws that hide in how browsers trust
@@ -48,7 +55,7 @@ security secondary):
 Supporting work: [takeover-check](https://github.com/MrVempiree/takeover-check)
 (subdomain-takeover checker, 49/49 tests on main),
 [Aureluis-Ai](https://github.com/MrVempiree/Aureluis-Ai) (Telegram AI
-assistant, built in TypeScript) and
+assistant, built in TypeScript, 80/80 tests passing, CI green) and
 [ClipForge](https://github.com/MrVempiree/ClipForge) (AI-agent skill for
 long-form to short-form video clipping: 11-stage pipeline, editorial
 scoring, ffmpeg rendering, captions, audio enhancement and automated
@@ -81,6 +88,13 @@ Six new tools, shipped December 2026:
   bug-bounty recon pipeline: subdomains, live hosts, tech detection and
   redirect-param discovery in one CLI.
 
+## Currently building
+
+In development now: checkers for OAuth/OIDC misconfiguration, GraphQL
+security, cloud-storage exposure, e-commerce business-logic tampering
+(price, quantity and coupon abuse) and AI-agent / MCP tool abuse. Each
+will be linked here once published with its test suite passing in CI.
+
 ## Skills
 
 What the repositories above demonstrate:
@@ -106,6 +120,8 @@ folder with any static file server.
 ## Contact
 
 - GitHub: https://github.com/MrVempiree
+- Portfolio: https://mrvempiree.github.io/portfolio/
+- Fiverr: https://www.fiverr.com/mrvempiree
 - Email: mrvempiree@gmail.com
 
 ## License

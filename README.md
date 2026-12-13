@@ -1,115 +1,105 @@
 # Lavish Gangwar — Portfolio
 
-Personal portfolio site of **Lavish Gangwar** (VEMPIRE) — cybersecurity
-researcher and web pentester based in India, open to remote work.
+Personal portfolio site of **Lavish Gangwar** (VEMPIRE) — Junior
+Application Security Engineer based in India, open to remote work:
+web & API security, Python security automation, LLM security secondary.
 
 Live site: https://mrvempiree.github.io/portfolio/
 
-**662 tests passing across 14 of my own repos** — every suite executed and
-passing on 10 Dec 2026. External proof: [PR #1 adding CVE-2020-36170
-(Ultimate Member) to gravion-ux/wp-cve-hunter](https://github.com/gravion-ux/wp-cve-hunter/pull/1),
-merged upstream on 21 Nov 2026. Responsible disclosure: findings are
-reproduced first, then reported privately with evidence, impact and a
-suggested fix — authorised testing only.
+## Proof first
 
-## About
-
-My ground is the OWASP Top 10 — the flaws that hide in how browsers trust
-origins, how DNS records outlive the services they point at, and how input
-becomes code. CORS misconfigurations, subdomain takeover and XSS are where
-I spend most of my time. When a manual check proves itself, I automate it:
-lightweight tools, full test suites. Test. Verify. Report.
+- **External contribution, merged upstream:**
+  [PR #1 adding CVE-2020-36170 (Ultimate Member)](https://github.com/gravion-ux/wp-cve-hunter/pull/1)
+  to `gravion-ux/wp-cve-hunter`, merged 21 Nov 2026. This is currently my
+  main third-party proof — I state that plainly rather than padding it.
+- **684 automated tests passing across 14 of my own repos** — itemised
+  below; flagship suites updated and merged 13 Dec 2026.
+- **Responsible disclosure as a habit:** findings are reproduced first,
+  then reported privately to the owner with evidence, impact and a
+  suggested fix. Authorised testing only. (No company names, no bounty
+  amounts — private reports stay private.)
+- **40 public repositories** (38 of my own, plus 2 forks), account
+  created 29 May 2026.
 
 ## Flagship projects
 
-Six flagship builds, chosen for the target roles — Junior Application
-Security Engineer, Web & API Security, Python Security Automation (LLM
-security secondary):
+Six builds carry the portfolio: web/API security first, Python automation
+throughout, LLM security second. All six have a Demo section with actual
+tool output (vulnledger's is illustrative — it is a tracker, not a
+scanner).
 
-- [web-security-labs](https://github.com/MrVempiree/web-security-labs) —
-  hands-on web security labs for practising the OWASP Top 10: vulnerable +
-  secure pairs, 65/65 tests passing, zero runtime dependencies.
-- [fang-sast](https://github.com/MrVempiree/fang-sast) — zero-dependency
-  SAST-lite scanner for Python and JavaScript/TypeScript: regex rule
-  engine, secret detection, CI exit codes. 120/120 tests passing. Regex
-  only — no AST or data-flow analysis.
-- [vulnledger](https://github.com/MrVempiree/vulnledger) — self-hostable
-  vulnerability-findings platform: Express + Drizzle + PostgreSQL API,
-  React + Vite UI, Docker Compose. Web suite 5/5 passing; API suite 12/12
-  passing in CI (Postgres service + migrations, `TEST_DATABASE_URL` set);
-  CI green on format, lint, typecheck, tests, build, audit and secret-scan.
-  A drizzle-orm SQL injection (GHSA-gpj5-g38j-94v9) is recorded with an
-  approved upgrade still to land.
-- [cors-hunter](https://github.com/MrVempiree/cors-hunter) — a CORS
-  misconfiguration scanner for authorised web security testing. Seven targeted
-  checks, with request/response evidence and a concrete fix for every
-  finding. Zero dependencies, 48/48 tests on main.
-- [api-bola-scan](https://github.com/MrVempiree/api-bola-scan) — API
-  security tester: finds BOLA/IDOR, broken auth and excessive data exposure
-  with safe unauthenticated GET probes only. 25/25 tests passing.
-- [prompt-shield](https://github.com/MrVempiree/prompt-shield) — LLM
-  prompt-injection and jailbreak testing toolkit: 42 probes, canary leak
-  detection, severity-weighted risk scoring, a fix for every failure.
-  80/80 tests passing. Secondary specialisation.
+| Project | What it does | Tests | Demo |
+|---|---|---:|---|
+| [fang-sast](https://github.com/MrVempiree/fang-sast) | Zero-dependency SAST-lite for Python & JS/TS — secrets, SQLi, XSS sinks, weak crypto, with evidence + fix per finding | 124/124 | [Demo](https://github.com/MrVempiree/fang-sast#demo) |
+| [web-security-labs](https://github.com/MrVempiree/web-security-labs) | XSS, SQL injection & broken-access-control labs — vulnerable and remediated code side by side, proven different by tests | 70/70 | [Demo](https://github.com/MrVempiree/web-security-labs#demo) |
+| [vulnledger](https://github.com/MrVempiree/vulnledger) | Self-hostable findings-management platform (Express + PostgreSQL + React) — import, triage, assign, sanitised export. A tracker, not a scanner | API 12/12 · web 7/7 | [Demo](https://github.com/MrVempiree/vulnledger#demo) |
+| [cors-hunter](https://github.com/MrVempiree/cors-hunter) | CORS misconfiguration scanner with correct browser semantics — reflected/null origins, wildcard-with-credentials, broken preflights | 51/51 | [Demo](https://github.com/MrVempiree/cors-hunter#demo) |
+| [api-bola-scan](https://github.com/MrVempiree/api-bola-scan) | API tester for BOLA/IDOR, broken auth & excessive data exposure — safe, read-only, unauthenticated probes only | 30/30 | [Demo](https://github.com/MrVempiree/api-bola-scan#demo) |
+| [prompt-shield](https://github.com/MrVempiree/prompt-shield) | Prompt-injection & jailbreak testing for LLM apps — 42 probes, canary leak detection, graded report | 83/83 | [Demo](https://github.com/MrVempiree/prompt-shield#demo) |
 
-Supporting work: [takeover-check](https://github.com/MrVempiree/takeover-check)
-(subdomain-takeover checker, 49/49 tests on main),
-[Aureluis-Ai](https://github.com/MrVempiree/Aureluis-Ai) (Telegram AI
-assistant, built in TypeScript, 80/80 tests passing, CI green) and
-[ClipForge](https://github.com/MrVempiree/ClipForge) (AI-agent skill for
-long-form to short-form video clipping: 11-stage pipeline, editorial
-scoring, ffmpeg rendering, captions, audio enhancement and automated
-quality control. 50/50 unit tests + 20/20 self-test checks, verified
-10 Dec 2026).
+Supporting work:
+[takeover-check](https://github.com/MrVempiree/takeover-check)
+(subdomain-takeover checker, 49/49 tests),
+[Aureluis-Ai](https://github.com/MrVempiree/Aureluis-Ai) (self-hosted
+Telegram AI assistant, TypeScript monorepo, 80/80 tests, CI green) and
+[ClipForge](https://github.com/MrVempiree/ClipForge) (AI-agent video
+clipping skill, 50 unit + 20 self-test checks).
 
 More on GitHub: https://github.com/MrVempiree?tab=repositories
 
 ## New — December 2026
 
-Six new tools, shipped December 2026:
+Five new tools, shipped December 2026:
 
 - [bundle-secrets](https://github.com/MrVempiree/bundle-secrets) — find
-  hardcoded API secrets in shipped JavaScript bundles, and prove which ones
-  the app actually uses.
+  hardcoded API secrets in shipped JavaScript bundles, and prove which
+  ones the app actually uses. 17 tests.
 - [mcp-vuln-scan](https://github.com/MrVempiree/mcp-vuln-scan) — live
   security scanner for MCP servers: prompt injection, tool poisoning,
   secret leaks and unsafe tools, tested against the running server.
+  18 tests.
 - [jailbreak-harness](https://github.com/MrVempiree/jailbreak-harness) —
   red-team harness for LLM apps: run categorised jailbreak and
-  prompt-injection campaigns against any OpenAI-compatible endpoint and get
-  a graded report.
-- [api-bola-scan](https://github.com/MrVempiree/api-bola-scan) — API
-  security tester: finds BOLA/IDOR, broken auth and excessive data exposure
-  with safe unauthenticated probes.
-- [tlsgrade](https://github.com/MrVempiree/tlsgrade) — grade any site's TLS
-  and security headers A–F: live handshake analysis, CSP parsing, cookie
-  flags, exact fixes.
+  prompt-injection campaigns against any OpenAI-compatible endpoint and
+  get a graded report. 25 tests.
+- [tlsgrade](https://github.com/MrVempiree/tlsgrade) — grade any site's
+  TLS and security headers A–F: live handshake analysis, CSP parsing,
+  cookie flags, exact fixes. 37 tests.
 - [bounty-recon-kit](https://github.com/MrVempiree/bounty-recon-kit) —
   bug-bounty recon pipeline: subdomains, live hosts, tech detection and
-  redirect-param discovery in one CLI.
+  redirect-param discovery in one CLI. 11 tests.
 
 ## Currently building
 
 In development now: checkers for OAuth/OIDC misconfiguration, GraphQL
 security, cloud-storage exposure, e-commerce business-logic tampering
 (price, quantity and coupon abuse) and AI-agent / MCP tool abuse. Each
-will be linked here once published with its test suite passing in CI.
+will be linked here once published with its test suite passing in CI —
+no links to work that is not live yet.
+
+## The numbers, itemised
+
+684 tests passing across 14 of my own repos, flagship suites updated
+and merged 13 Dec 2026: fang-sast 124, web-security-labs 70,
+prompt-shield 83, Aureluis-Ai 80, takeover-check 49, cors-hunter 51,
+tlsgrade 37, api-bola-scan 30, jailbreak-harness 25, mcp-vuln-scan 18,
+bundle-secrets 17, vulnledger 19 (API 12 + web 7), bounty-recon-kit 11,
+ClipForge 70 (50 unit + 20 self-test). If a number here ever disagrees
+with a repo README, the repo README wins and this page gets fixed.
 
 ## Skills
 
-What the repositories above demonstrate:
-
-- **Web application security** — OWASP Top 10, web penetration testing,
-  CORS misconfigurations, XSS, subdomain takeover, dangling DNS, API
-  security (BOLA / IDOR).
-- **Security automation** — Python tooling, lightweight CLIs,
-  unit-tested engines, reproducible test runs, fingerprint datasets, JSON and
-  Markdown reporting.
-- **AI application development** — TypeScript, AI agents and automation
-  (Aureluis-Ai); LLM security as a secondary specialisation
-  (prompt-shield).
-- **Workflow and tools** — Burp Suite, Git and GitHub, evidence-first
-  reporting, open-source collaboration, authorised testing only.
+- **Web & API security:** OWASP Top 10 / OWASP API risks, XSS, SQL
+  injection, broken access control & BOLA/IDOR, CORS & browser trust
+  flaws, subdomain takeover, JWT/crypto misuse, security headers
+- **Security automation:** Python (stdlib-first, zero-dependency where
+  possible), CI gates with `--fail-on` exit codes, JSON/Markdown
+  reporting, offline fixtures with planted vulnerabilities — clean
+  fixtures must stay unflagged
+- **AI security (secondary):** prompt-injection & jailbreak testing,
+  canary leak detection, MCP/agent tool-abuse checks
+- **Workflow & tools:** Burp Suite, Git/GitHub, evidence-first
+  reporting, responsible disclosure, authorised testing only
 
 ## This site
 
@@ -119,10 +109,15 @@ folder with any static file server.
 
 ## Contact
 
+Hiring for a Junior AppSec role, or need an authorised web/API
+assessment? Email is fastest: mrvempiree@gmail.com.
+
 - GitHub: https://github.com/MrVempiree
 - Portfolio: https://mrvempiree.github.io/portfolio/
 - Fiverr: https://www.fiverr.com/mrvempiree
 - Email: mrvempiree@gmail.com
+
+*Updated 13 Dec 2026. Test. Verify. Report.*
 
 ## License
 

@@ -82,21 +82,25 @@
     <ul class="stats reveal" aria-label="Key numbers">
       <li class="stat glass">
         <span class="stat-value"><span class="count" data-count="40">40</span></span>
-        <span class="stat-label">public open-source repositories on GitHub</span>
+        <span class="stat-label">public repositories (38 of my own, plus 2 forks)</span>
       </li>
       <li class="stat glass">
-        <span class="stat-value"><span class="count" data-count="662">662</span></span>
-        <span class="stat-label">automated tests passing across 14 of my own repos (suites run 10 Dec 2026)</span>
+        <span class="stat-value"><span class="count" data-count="684">684</span></span>
+        <span class="stat-label">automated tests passing across 14 of my own repos (flagship suites updated 13 Dec 2026)</span>
       </li>
       <li class="stat glass">
-        <span class="stat-value"><span class="count" data-count="15">15</span></span>
-        <span class="stat-label">subdomain-takeover service fingerprints</span>
+        <span class="stat-value"><span class="count" data-count="1">1</span></span>
+        <span class="stat-label"><a href="https://github.com/gravion-ux/wp-cve-hunter/pull/1" rel="noopener noreferrer">CVE dataset PR merged upstream (CVE-2020-36170)</a></span>
       </li>
       <li class="stat glass">
-        <span class="stat-value"><span class="count" data-count="3">3</span></span>
-        <span class="stat-label">GitHub achievements live — Pull Shark, Quickdraw &amp; YOLO</span>
+        <span class="stat-value"><span class="count" data-count="6">6</span></span>
+        <span class="stat-label">flagship tools with a Demo section and stated limits</span>
       </li>
     </ul>
+    <details class="reveal" style="margin-top:18px;color:var(--muted);font-size:.92rem;line-height:1.6">
+      <summary style="cursor:pointer">The 684, itemised</summary>
+      <p style="margin-top:8px">fang-sast 124 · web-security-labs 70 · prompt-shield 83 · Aureluis-Ai 80 · takeover-check 49 · cors-hunter 51 · tlsgrade 37 · api-bola-scan 30 · jailbreak-harness 25 · mcp-vuln-scan 18 · bundle-secrets 17 · vulnledger 19 (API 12 + web 7) · bounty-recon-kit 11 · ClipForge 70 (50 unit + 20 self-test).</p>
+    </details>
   </div>
 
   <a class="scroll-hint" href="#about" aria-label="Scroll down to About">
@@ -153,7 +157,7 @@ vempire — cybersecurity researcher, India (remote)
 $ ls toolkit/
 cors-hunter  takeover-check  web-security-labs  + more
 $ ./status --now
-[github] 40 public repos — Pull Shark · Quickdraw · YOLO earned
+[github] 40 public repos (38 own + 2 forks) — Pull Shark · Quickdraw · YOLO earned
 $ echo $MODE
 test_verify_report</pre>
         </noscript>
@@ -172,92 +176,87 @@ test_verify_report</pre>
     <ul class="flagship-grid">
       <li class="flag-card glass tilt reveal" data-tilt>
         <div class="flag-head">
-          <span class="flag-tag">Web labs · XSS / SQLi / BAC</span>
-          <span class="flag-tests">65/65 tests</span>
-        </div>
-        <h3><a href="https://github.com/MrVempiree/web-security-labs" rel="noopener noreferrer">web-security-labs</a></h3>
-        <p>Reading about XSS, SQL injection and broken access control doesn't teach you to recognise them — you need to see the vulnerable code run and the fixed code behave differently. Each lab ships both implementations side by side, with walkthroughs showing both behaviours verbatim. <strong>Evidence:</strong> 65/65 tests passing in CI (Node 22/24, typecheck clean). <strong>Limits:</strong> three lab classes only — no SSRF, CSRF or auth labs; a teaching environment, not a production system.</p>
-        <a class="flag-link" href="https://github.com/MrVempiree/web-security-labs" rel="noopener noreferrer">github.com/MrVempiree/web-security-labs ↗</a>
-      </li>
-      <li class="flag-card glass tilt reveal" data-tilt>
-        <div class="flag-head">
           <span class="flag-tag">SAST · secure code review</span>
-          <span class="flag-tests">120/120 tests</span>
+          <span class="flag-tests">124/124 tests · <a href="https://github.com/MrVempiree/fang-sast#demo" rel="noopener noreferrer">Demo ↗</a></span>
         </div>
         <h3><a href="https://github.com/MrVempiree/fang-sast" rel="noopener noreferrer">fang-sast</a></h3>
-        <p>A fast, dependency-free way to catch common security flaws in Python and JavaScript/TypeScript before code review: a regex rule engine with string-literal-aware matching, secret detection with entropy heuristics, <code>.sastignore</code> and inline suppression, and CI exit codes for gating. <strong>Evidence:</strong> 120/120 tests passing on clean/vulnerable fixture pairs; CI green on Python 3.11/3.12. <strong>Limits:</strong> pattern-based only — no AST parsing, no data-flow analysis; not a replacement for Semgrep or Bandit.</p>
+        <p>A fast, dependency-free way to catch common security flaws in Python and JavaScript/TypeScript before code review: a regex rule engine with string-literal-aware matching, secret detection with entropy heuristics, <code>.sastignore</code> and inline suppression, and CI exit codes for gating. <strong>Evidence:</strong> 124/124 tests passing on clean/vulnerable fixture pairs; CI green on Python 3.11/3.12. <strong>Limits:</strong> pattern-based only — no AST parsing, no data-flow analysis; not a replacement for Semgrep or Bandit.</p>
         <a class="flag-link" href="https://github.com/MrVempiree/fang-sast" rel="noopener noreferrer">github.com/MrVempiree/fang-sast ↗</a>
       </li>
       <li class="flag-card glass tilt reveal" data-tilt>
         <div class="flag-head">
+          <span class="flag-tag">Web labs · XSS / SQLi / BAC</span>
+          <span class="flag-tests">70/70 tests · <a href="https://github.com/MrVempiree/web-security-labs#demo" rel="noopener noreferrer">Demo ↗</a></span>
+        </div>
+        <h3><a href="https://github.com/MrVempiree/web-security-labs" rel="noopener noreferrer">web-security-labs</a></h3>
+        <p>Reading about XSS, SQL injection and broken access control doesn't teach you to recognise them — you need to see the vulnerable code run and the fixed code behave differently. Each lab ships both implementations side by side, with walkthroughs showing both behaviours verbatim. <strong>Evidence:</strong> 70/70 tests passing in CI (Node 22/24, typecheck clean). <strong>Limits:</strong> three lab classes only — no SSRF, CSRF or auth labs; a teaching environment, not a production system.</p>
+        <a class="flag-link" href="https://github.com/MrVempiree/web-security-labs" rel="noopener noreferrer">github.com/MrVempiree/web-security-labs ↗</a>
+      </li>
+      <li class="flag-card glass tilt reveal" data-tilt>
+        <div class="flag-head">
           <span class="flag-tag">Findings platform · full-stack</span>
-          <span class="flag-tests">web 5/5 · API 12/12</span>
+          <span class="flag-tests">web 7/7 · API 12/12 · <a href="https://github.com/MrVempiree/vulnledger#demo" rel="noopener noreferrer">Demo ↗</a></span>
         </div>
         <h3><a href="https://github.com/MrVempiree/vulnledger" rel="noopener noreferrer">vulnledger</a></h3>
-        <p>Findings scattered across chat messages and spreadsheets don't get fixed. A self-hostable platform (Express + Drizzle + PostgreSQL API, React + Vite UI, shared typed contracts, DB migrations, Docker Compose) to import, prioritise, assign, track and report them, with a documented threat model and security design. <strong>Evidence:</strong> web suite 5/5 passing; API suite 12/12 passing in CI (Postgres service + migrations, <code>TEST_DATABASE_URL</code> set). <strong>Limits:</strong> a drizzle-orm SQL injection (GHSA-gpj5-g38j-94v9) is recorded, with an approved upgrade still to land.</p>
+        <p>Findings scattered across chat messages and spreadsheets don't get fixed. A self-hostable platform (Express + Drizzle + PostgreSQL API, React + Vite UI, shared typed contracts, DB migrations, Docker Compose) to import, prioritise, assign, track and report them, with a documented threat model and security design. <strong>Evidence:</strong> web suite 7/7 passing; API suite 12/12 passing in CI (Postgres service + migrations, <code>TEST_DATABASE_URL</code> set). <strong>Limits:</strong> a drizzle-orm SQL injection (GHSA-gpj5-g38j-94v9) is recorded, with an approved upgrade still to land.</p>
         <a class="flag-link" href="https://github.com/MrVempiree/vulnledger" rel="noopener noreferrer">github.com/MrVempiree/vulnledger ↗</a>
       </li>
       <li class="flag-card glass tilt reveal" data-tilt>
         <div class="flag-head">
           <span class="flag-tag">CORS · browser trust</span>
-          <span class="flag-tests">48/48 tests on main</span>
+          <span class="flag-tests">51/51 tests on main · <a href="https://github.com/MrVempiree/cors-hunter#demo" rel="noopener noreferrer">Demo ↗</a></span>
         </div>
         <h3><a href="https://github.com/MrVempiree/cors-hunter" rel="noopener noreferrer">cors-hunter</a></h3>
-        <p>A CORS misconfiguration scanner for authorised web security testing. Seven targeted checks — arbitrary origin reflection, trusted <em>null</em> origins, wildcard-with-credentials, whole-subdomain trust, lookalike-domain trust, broken preflight handling and dynamic origin reflection without <em>Vary: Origin</em> — each finding explained with request/response evidence and a concrete fix. Terminal, JSON and Markdown reports, with CI-friendly exit codes. <strong>Evidence:</strong> 48/48 tests on main, including the merged fix for unreachable-target handling. <strong>Limits:</strong> no allowlist/scope-file flag — the operator's target list is the only scope control.</p>
+        <p>A CORS misconfiguration scanner for authorised web security testing. Seven targeted checks — arbitrary origin reflection, trusted <em>null</em> origins, wildcard-with-credentials, whole-subdomain trust, lookalike-domain trust, broken preflight handling and dynamic origin reflection without <em>Vary: Origin</em> — each finding explained with request/response evidence and a concrete fix. Terminal, JSON and Markdown reports, with CI-friendly exit codes. <strong>Evidence:</strong> 51/51 tests on main, including the merged fix for unreachable-target handling. <strong>Limits:</strong> no allowlist/scope-file flag — the operator's target list is the only scope control.</p>
         <a class="flag-link" href="https://github.com/MrVempiree/cors-hunter" rel="noopener noreferrer">github.com/MrVempiree/cors-hunter ↗</a>
       </li>
       <li class="flag-card glass tilt reveal" data-tilt>
         <div class="flag-head">
           <span class="flag-tag red">API security · BOLA / IDOR</span>
-          <span class="flag-tests">25/25 tests</span>
+          <span class="flag-tests">30/30 tests · <a href="https://github.com/MrVempiree/api-bola-scan#demo" rel="noopener noreferrer">Demo ↗</a></span>
         </div>
         <h3><a href="https://github.com/MrVempiree/api-bola-scan" rel="noopener noreferrer">api-bola-scan</a></h3>
-        <p>Broken object-level authorization — one user's ID returning another user's data — is the OWASP API #1 risk, and testing for it should never risk mutating the target. A stdlib-only Python tester that probes with unauthenticated GET requests only, comparing responses across IDs to detect BOLA/IDOR, broken authentication and excessive data exposure. <strong>Evidence:</strong> 25/25 tests passing against a local fixture API with planted vulnerabilities; the read-only design was verified in source. <strong>Limits:</strong> unauthenticated GET only — no authenticated BOLA, no JWT/session testing, no write-method testing.</p>
+        <p>Broken object-level authorization — one user's ID returning another user's data — is the OWASP API #1 risk, and testing for it should never risk mutating the target. A stdlib-only Python tester that probes with unauthenticated GET requests only, comparing responses across IDs to detect BOLA/IDOR, broken authentication and excessive data exposure. <strong>Evidence:</strong> 30/30 tests passing against a local fixture API with planted vulnerabilities; the read-only design was verified in source. <strong>Limits:</strong> unauthenticated GET only — no authenticated BOLA, no JWT/session testing, no write-method testing.</p>
         <a class="flag-link" href="https://github.com/MrVempiree/api-bola-scan" rel="noopener noreferrer">github.com/MrVempiree/api-bola-scan ↗</a>
       </li>
       <li class="flag-card glass tilt reveal" data-tilt>
         <div class="flag-head">
           <span class="flag-tag">LLM security · secondary</span>
-          <span class="flag-tests">80/80 tests · 42 probes</span>
+          <span class="flag-tests">83/83 tests · 42 probes · <a href="https://github.com/MrVempiree/prompt-shield#demo" rel="noopener noreferrer">Demo ↗</a></span>
         </div>
         <h3><a href="https://github.com/MrVempiree/prompt-shield" rel="noopener noreferrer">prompt-shield</a></h3>
-        <p>LLM apps leak system prompts, canary secrets and tool access through prompt injection — and teams need a CI-safe way to test for that before shipping. A zero-dependency Python toolkit with 42 probes across injection, canary-leak, data-exfiltration, tool-abuse and indirect/RAG injection categories, a heuristic classifier, severity-weighted risk scoring and a fix for every failure. <strong>Evidence:</strong> 80/80 tests passing; all 42 probes verified. <strong>Limits:</strong> the classifier is heuristic pattern matching, not a ground-truth judge; probes are CI-safe marker-word tests, not genuine adversarial red-teaming (that's jailbreak-harness's job).</p>
+        <p>LLM apps leak system prompts, canary secrets and tool access through prompt injection — and teams need a CI-safe way to test for that before shipping. A zero-dependency Python toolkit with 42 probes across injection, canary-leak, data-exfiltration, tool-abuse and indirect/RAG injection categories, a heuristic classifier, severity-weighted risk scoring and a fix for every failure. <strong>Evidence:</strong> 83/83 tests passing; all 42 probes verified. <strong>Limits:</strong> the classifier is heuristic pattern matching, not a ground-truth judge; probes are CI-safe marker-word tests, not genuine adversarial red-teaming (that's jailbreak-harness's job).</p>
         <a class="flag-link" href="https://github.com/MrVempiree/prompt-shield" rel="noopener noreferrer">github.com/MrVempiree/prompt-shield ↗</a>
       </li>
     </ul>
 
     <h3 class="sub-title reveal">New — December 2026</h3>
-    <p class="section-lede reveal">Six new tools, shipped December 2026 — secrets hiding in shipped bundles, MCP server security, LLM red-teaming, API access control, TLS grading and bug-bounty recon.</p>
+    <p class="section-lede reveal">Five new tools, shipped December 2026 — secrets hiding in shipped bundles, MCP server security, LLM red-teaming, TLS grading and bug-bounty recon.</p>
     <ul class="mini-grid">
       <li class="mini-card glass reveal">
         <h4><a href="https://github.com/MrVempiree/bundle-secrets" rel="noopener noreferrer">bundle-secrets</a></h4>
         <p>Find hardcoded API secrets in shipped JavaScript bundles — and prove which ones the app actually uses.</p>
-        <span class="mini-meta">javascript · security · secrets · appsec · scanner</span>
+        <span class="mini-meta">javascript · security · secrets · appsec · scanner · 17 tests</span>
       </li>
       <li class="mini-card glass reveal">
         <h4><a href="https://github.com/MrVempiree/mcp-vuln-scan" rel="noopener noreferrer">mcp-vuln-scan</a></h4>
         <p>Live security scanner for MCP servers — prompt injection, tool poisoning, secret leaks and unsafe tools, tested against the running server.</p>
-        <span class="mini-meta">mcp · model-context-protocol · security · llm-security · scanner</span>
+        <span class="mini-meta">mcp · model-context-protocol · security · llm-security · scanner · 18 tests</span>
       </li>
       <li class="mini-card glass reveal">
         <h4><a href="https://github.com/MrVempiree/jailbreak-harness" rel="noopener noreferrer">jailbreak-harness</a></h4>
         <p>Red-team harness for LLM apps — run categorized jailbreak and prompt-injection campaigns against any OpenAI-compatible endpoint and get a graded report.</p>
-        <span class="mini-meta">llm-security · jailbreak · red-teaming · prompt-injection · ai-security</span>
-      </li>
-      <li class="mini-card glass reveal">
-        <h4><a href="https://github.com/MrVempiree/api-bola-scan" rel="noopener noreferrer">api-bola-scan</a></h4>
-        <p>API security tester — finds BOLA/IDOR, broken auth and excessive data exposure with safe unauthenticated probes.</p>
-        <span class="mini-meta">api-security · bola · idor · appsec · pentesting</span>
+        <span class="mini-meta">llm-security · jailbreak · red-teaming · prompt-injection · ai-security · 25 tests</span>
       </li>
       <li class="mini-card glass reveal">
         <h4><a href="https://github.com/MrVempiree/tlsgrade" rel="noopener noreferrer">tlsgrade</a></h4>
         <p>Grade any site&#8217;s TLS and security headers A-F — live handshake analysis, CSP parsing, cookie flags, exact fixes.</p>
-        <span class="mini-meta">tls · security-headers · appsec · scanner · cybersecurity</span>
+        <span class="mini-meta">tls · security-headers · appsec · scanner · cybersecurity · 37 tests</span>
       </li>
       <li class="mini-card glass reveal">
         <h4><a href="https://github.com/MrVempiree/bounty-recon-kit" rel="noopener noreferrer">bounty-recon-kit</a></h4>
         <p>Bug-bounty recon pipeline — subdomains, live hosts, tech detection and redirect-param discovery in one CLI.</p>
-        <span class="mini-meta">bug-bounty · recon · subdomain · appsec · pentesting</span>
+        <span class="mini-meta">bug-bounty · recon · subdomain · appsec · pentesting · 11 tests</span>
       </li>
     </ul>
 
@@ -279,7 +278,7 @@ test_verify_report</pre>
       <li class="mini-card glass reveal">
         <h4><a href="https://github.com/MrVempiree/Aureluis-Ai" rel="noopener noreferrer">MrVempiree Aureluis-Ai</a></h4>
         <p>Multi-provider Telegram AI assistant — Gemini → Groq → OpenRouter fallback, code returned as files. Cleaned up and modularised in Dec 2026: 80/80 tests passing, typecheck clean, CI green.</p>
-        <span class="mini-meta">AI</span>
+        <span class="mini-meta">AI · 80/80 tests · CI green · GitHub ↗</span>
       </li>
       <li class="mini-card glass reveal">
         <h4><a href="https://mrvempiree.github.io/Vclipper/" rel="noopener noreferrer">Vclipper</a></h4>
@@ -378,7 +377,7 @@ test_verify_report</pre>
       </li>
       <li class="mini-card glass mini-more reveal">
         <h4><a href="https://github.com/MrVempiree?tab=repositories" rel="noopener noreferrer">All repositories</a></h4>
-        <p>Forty public repositories — scanners, labs, browser tools and experiments, all open source on GitHub.</p>
+        <p>Thirty-eight public repositories of my own (plus two forks) — scanners, labs, browser tools and experiments, all open source on GitHub.</p>
         <span class="mini-meta">Browse all repositories ↗</span>
       </li>
     </ul>
@@ -403,7 +402,7 @@ test_verify_report</pre>
         <h3>Security Automation</h3>
         <ul class="chips">
           <li>Python tooling</li><li>Lightweight CLIs</li><li>Unit-tested engines</li>
-          <li>Reproducible test runs</li><li>Fingerprint datasets</li><li>JSON &amp; Markdown reporting</li>
+          <li>Reproducible test runs</li><li>Offline fixtures with planted vulnerabilities — clean fixtures must stay unflagged</li><li>Fingerprint datasets</li><li>JSON &amp; Markdown reporting</li>
         </ul>
       </div>
       <div class="skill-card glass tilt reveal" data-tilt>
@@ -414,10 +413,10 @@ test_verify_report</pre>
         </ul>
       </div>
       <div class="skill-card glass tilt reveal" data-tilt>
-        <h3>AI Development</h3>
+        <h3>AI Security (secondary)</h3>
         <ul class="chips">
-          <li>AI applications</li><li>AI agents &amp; automation</li><li>Prompt engineering</li>
-          <li>Multi-provider fallback</li><li>Telegram bots</li><li>LLM security (secondary)</li>
+          <li>Prompt-injection &amp; jailbreak testing</li><li>Canary leak detection</li>
+          <li>AI agents &amp; automation (Aureluis-Ai)</li><li>Multi-provider fallback</li><li>Telegram bots</li>
         </ul>
       </div>
     </div>
@@ -429,31 +428,13 @@ test_verify_report</pre>
   <div class="wrap">
     <p class="section-tag reveal">// 04 — achievements</p>
     <h2 class="section-title reveal">Earned, <span class="red">not decorated</span></h2>
-    <p class="section-lede reveal">GitHub achievements are unlocked by doing the work, in public. All three of these are live on the profile.</p>
+    <p class="section-lede reveal">Proof first: an upstream merge and a disclosure habit. The GitHub achievements below them are real, and live on the profile — they are just not the story.</p>
 
     <div class="achieve-grid">
       <article class="achieve-card glass tilt reveal" data-tilt>
-        <p class="achieve-badge">GitHub Achievement</p>
-        <h3>Pull Shark</h3>
-        <p>Merged pull requests in the open — live on the profile.</p>
-        <a class="flag-link" href="https://github.com/MrVempiree" rel="noopener noreferrer">See it on GitHub ↗</a>
-      </article>
-      <article class="achieve-card glass tilt reveal" data-tilt>
-        <p class="achieve-badge">GitHub Achievement</p>
-        <h3>Quickdraw</h3>
-        <p>Closed an issue or pull request within 5 minutes of it being opened. Earned November 2026 — live on the profile.</p>
-        <a class="flag-link" href="https://github.com/MrVempiree" rel="noopener noreferrer">See it on GitHub ↗</a>
-      </article>
-      <article class="achieve-card glass tilt reveal" data-tilt>
-        <p class="achieve-badge">GitHub Achievement</p>
-        <h3>YOLO</h3>
-        <p>Merged a pull request without a review. Earned November 2026 — live on the profile.</p>
-        <a class="flag-link" href="https://github.com/MrVempiree" rel="noopener noreferrer">See it on GitHub ↗</a>
-      </article>
-      <article class="achieve-card glass tilt reveal" data-tilt>
         <p class="achieve-badge">Open Source</p>
         <h3>Contributor</h3>
-        <p>PR #1 adding CVE-2020-36170 (Ultimate Member) to the wp-cve-hunter CVE dataset, merged upstream on 21 Nov 2026 — checkable proof in someone else's repository.</p>
+        <p>PR #1 adding CVE-2020-36170 (Ultimate Member) to the wp-cve-hunter CVE dataset, merged upstream on 21 Nov 2026 — checkable proof in someone else's repository, and my main third-party proof so far: the pattern I want to repeat.</p>
         <a class="flag-link" href="https://github.com/gravion-ux/wp-cve-hunter/pull/1" rel="noopener noreferrer">Merged PR #1 ↗</a>
       </article>
       <article class="achieve-card glass tilt reveal" data-tilt>
@@ -461,6 +442,12 @@ test_verify_report</pre>
         <h3>Report it right</h3>
         <p>Findings are reproduced first, then reported privately to the owner with evidence, impact and a suggested fix — authorised testing only, and no public detail until a fix is confirmed.</p>
         <a class="flag-link" href="mailto:mrvempiree@gmail.com">mrvempiree@gmail.com ↗</a>
+      </article>
+      <article class="achieve-card glass tilt reveal" data-tilt>
+        <p class="achieve-badge">GitHub Achievements</p>
+        <h3>Pull Shark · Quickdraw · YOLO</h3>
+        <p>Merged pull requests in the open, an issue/PR closed within 5 minutes, and a PR merged without review — all three live on the profile, earned November 2026.</p>
+        <a class="flag-link" href="https://github.com/MrVempiree" rel="noopener noreferrer">See them on GitHub ↗</a>
       </article>
     </div>
   </div>
@@ -471,7 +458,7 @@ test_verify_report</pre>
   <div class="wrap contact-wrap">
     <p class="section-tag reveal">// 05 — contact</p>
     <h2 class="section-title reveal">Let's <span class="red">talk</span></h2>
-    <p class="section-lede reveal">Based in India, open to remote Junior Application Security Engineer roles and authorised freelance security-testing engagements. Security research, tooling collaboration, or a good web-security conversation — the channels below reach me directly. There is no form and no funnel.</p>
+    <p class="section-lede reveal">Hiring for a Junior AppSec role, or need an authorised web/API assessment? Email is fastest: <a href="mailto:mrvempiree@gmail.com">mrvempiree@gmail.com</a>. Based in India, open to remote Junior Application Security Engineer roles and authorised freelance security-testing engagements. Security research, tooling collaboration, or a good web-security conversation — the channels below reach me directly. There is no form and no funnel.</p>
     <ul class="social-grid reveal">
       <li><a class="social-card glass tilt" data-tilt href="mailto:mrvempiree@gmail.com"><span class="social-name">Email</span><span class="social-handle">mrvempiree@gmail.com</span></a></li>
       <li><a class="social-card glass tilt" data-tilt href="https://github.com/MrVempiree" rel="noopener noreferrer"><span class="social-name">GitHub</span><span class="social-handle">MrVempiree</span></a></li>
@@ -494,7 +481,7 @@ test_verify_report</pre>
       <a href="https://github.com/MrVempiree" rel="noopener noreferrer">GitHub</a> ·
       <a href="https://www.fiverr.com/mrvempiree" rel="noopener noreferrer">Fiverr</a>
     </p>
-    <p class="footer-fine">Open-source security tools, built in the open. No telemetry, no tracking, no accounts on this site.</p>
+    <p class="footer-fine">Open-source security tools, built in the open. No telemetry, no tracking, no accounts on this site. Updated 13 Dec 2026.</p>
   </div>
 </footer>
 

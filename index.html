@@ -85,7 +85,7 @@
         <span class="stat-label">public repositories (38 of my own, plus 2 forks)</span>
       </li>
       <li class="stat glass">
-        <span class="stat-value"><span class="count" data-count="761">761</span></span>
+        <span class="stat-value"><span class="count" data-count="774">774</span></span>
         <span class="stat-label">automated tests passing across 14 of my own repos (flagship suites updated 15 Dec 2026)</span>
       </li>
       <li class="stat glass">
@@ -98,8 +98,8 @@
       </li>
     </ul>
     <details class="reveal" style="margin-top:18px;color:var(--muted);font-size:.92rem;line-height:1.6">
-      <summary style="cursor:pointer">The 761, itemised</summary>
-      <p style="margin-top:8px">fang-sast 132 · web-security-labs 86 · prompt-shield 91 · Aureluis-Ai 80 · takeover-check 88 · cors-hunter 57 · tlsgrade 37 · api-bola-scan 30 · jailbreak-harness 25 · mcp-vuln-scan 18 · bundle-secrets 17 · vulnledger 19 (API 12 + web 7) · bounty-recon-kit 11 · ClipForge 70 (50 unit + 20 self-test).</p>
+      <summary style="cursor:pointer">The 774, itemised</summary>
+      <p style="margin-top:8px">fang-sast 132 · web-security-labs 86 · prompt-shield 91 · Aureluis-Ai 80 · takeover-check 88 · cors-hunter 57 · tlsgrade 37 · api-bola-scan 43 · jailbreak-harness 25 · mcp-vuln-scan 18 · bundle-secrets 17 · vulnledger 19 (API 12 + web 7) · bounty-recon-kit 11 · ClipForge 70 (50 unit + 20 self-test).</p>
     </details>
   </div>
 
@@ -213,10 +213,10 @@ test_verify_report</pre>
       <li class="flag-card glass tilt reveal" data-tilt>
         <div class="flag-head">
           <span class="flag-tag red">API security · BOLA / IDOR</span>
-          <span class="flag-tests">30/30 tests · <a href="https://github.com/MrVempiree/api-bola-scan#demo" rel="noopener noreferrer">Demo ↗</a></span>
+          <span class="flag-tests">43/43 tests · <a href="https://github.com/MrVempiree/api-bola-scan#demo" rel="noopener noreferrer">Demo ↗</a></span>
         </div>
         <h3><a href="https://github.com/MrVempiree/api-bola-scan" rel="noopener noreferrer">api-bola-scan</a></h3>
-        <p>Broken object-level authorization — one user's ID returning another user's data — is the OWASP API #1 risk, and testing for it should never risk mutating the target. A stdlib-only Python tester that probes with unauthenticated GET requests only, comparing responses across IDs to detect BOLA/IDOR, broken authentication and excessive data exposure. <strong>Evidence:</strong> 30/30 tests passing against a local fixture API with planted vulnerabilities; the read-only design was verified in source. <strong>Limits:</strong> unauthenticated GET only — no authenticated BOLA, no JWT/session testing, no write-method testing.</p>
+        <p>Broken object-level authorization — one user's ID returning another user's data — is the OWASP API #1 risk, and testing for it should never risk mutating the target. A stdlib-only Python tester that probes with unauthenticated GET requests only, comparing responses across IDs to detect BOLA/IDOR, broken authentication, excessive data exposure and unbounded-list/pagination enumeration. <strong>Evidence:</strong> 43/43 tests passing against a local fixture API with planted vulnerabilities; the read-only design was verified in source. <strong>Limits:</strong> unauthenticated GET only — no authenticated BOLA, no JWT/session testing, no write-method testing.</p>
         <a class="flag-link" href="https://github.com/MrVempiree/api-bola-scan" rel="noopener noreferrer">github.com/MrVempiree/api-bola-scan ↗</a>
       </li>
       <li class="flag-card glass tilt reveal" data-tilt>

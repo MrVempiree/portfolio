@@ -12,7 +12,7 @@ Live site: https://mrvempiree.github.io/portfolio/
   [PR #1 adding CVE-2020-36170 (Ultimate Member)](https://github.com/gravion-ux/wp-cve-hunter/pull/1)
   to `gravion-ux/wp-cve-hunter`, merged 21 Nov 2026. This is currently my
   main third-party proof — I state that plainly rather than padding it.
-- **761 automated tests passing across 14 of my own repos** — itemised
+- **774 automated tests passing across 14 of my own repos** — itemised
   below; flagship suites updated and merged 15 Dec 2026.
 - **Responsible disclosure as a habit:** findings are reproduced first,
   then reported privately to the owner with evidence, impact and a
@@ -34,7 +34,7 @@ scanner).
 | [web-security-labs](https://github.com/MrVempiree/web-security-labs) | XSS, SQL injection, broken-access-control & SSRF labs — vulnerable and remediated code side by side, proven different by tests | 86/86 | [Demo](https://github.com/MrVempiree/web-security-labs#demo) |
 | [vulnledger](https://github.com/MrVempiree/vulnledger) | Self-hostable findings-management platform (Express + PostgreSQL + React) — import, triage, assign, sanitised export. A tracker, not a scanner | API 12/12 · web 7/7 | [Demo](https://github.com/MrVempiree/vulnledger#demo) |
 | [cors-hunter](https://github.com/MrVempiree/cors-hunter) | CORS misconfiguration scanner with correct browser semantics — reflected/null origins, wildcard-with-credentials, broken preflights | 57/57 | [Demo](https://github.com/MrVempiree/cors-hunter#demo) |
-| [api-bola-scan](https://github.com/MrVempiree/api-bola-scan) | API tester for BOLA/IDOR, broken auth & excessive data exposure — safe, read-only, unauthenticated probes only | 30/30 | [Demo](https://github.com/MrVempiree/api-bola-scan#demo) |
+| [api-bola-scan](https://github.com/MrVempiree/api-bola-scan) | API tester for BOLA/IDOR, broken auth, excessive data exposure & unbounded-list enumeration — safe, read-only, unauthenticated probes only | 43/43 | [Demo](https://github.com/MrVempiree/api-bola-scan#demo) |
 | [prompt-shield](https://github.com/MrVempiree/prompt-shield) | Prompt-injection & jailbreak testing for LLM apps — 42 probes, canary leak detection, graded report | 91/91 | [Demo](https://github.com/MrVempiree/prompt-shield#demo) |
 
 Supporting work:
@@ -79,10 +79,10 @@ no links to work that is not live yet.
 
 ## The numbers, itemised
 
-761 tests passing across 14 of my own repos, flagship suites updated
+774 tests passing across 14 of my own repos, flagship suites updated
 and merged 15 Dec 2026: fang-sast 132, web-security-labs 86,
 prompt-shield 91, Aureluis-Ai 80, takeover-check 88, cors-hunter 57,
-tlsgrade 37, api-bola-scan 30, jailbreak-harness 25, mcp-vuln-scan 18,
+tlsgrade 37, api-bola-scan 43, jailbreak-harness 25, mcp-vuln-scan 18,
 bundle-secrets 17, vulnledger 19 (API 12 + web 7), bounty-recon-kit 11,
 ClipForge 70 (50 unit + 20 self-test). If a number here ever disagrees
 with a repo README, the repo README wins and this page gets fixed.

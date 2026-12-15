@@ -85,8 +85,8 @@
         <span class="stat-label">public repositories (38 of my own, plus 2 forks)</span>
       </li>
       <li class="stat glass">
-        <span class="stat-value"><span class="count" data-count="684">684</span></span>
-        <span class="stat-label">automated tests passing across 14 of my own repos (flagship suites updated 13 Dec 2026)</span>
+        <span class="stat-value"><span class="count" data-count="706">706</span></span>
+        <span class="stat-label">automated tests passing across 14 of my own repos (flagship suites updated 15 Dec 2026)</span>
       </li>
       <li class="stat glass">
         <span class="stat-value"><span class="count" data-count="1">1</span></span>
@@ -98,8 +98,8 @@
       </li>
     </ul>
     <details class="reveal" style="margin-top:18px;color:var(--muted);font-size:.92rem;line-height:1.6">
-      <summary style="cursor:pointer">The 684, itemised</summary>
-      <p style="margin-top:8px">fang-sast 124 · web-security-labs 70 · prompt-shield 83 · Aureluis-Ai 80 · takeover-check 49 · cors-hunter 51 · tlsgrade 37 · api-bola-scan 30 · jailbreak-harness 25 · mcp-vuln-scan 18 · bundle-secrets 17 · vulnledger 19 (API 12 + web 7) · bounty-recon-kit 11 · ClipForge 70 (50 unit + 20 self-test).</p>
+      <summary style="cursor:pointer">The 706, itemised</summary>
+      <p style="margin-top:8px">fang-sast 132 · web-security-labs 70 · prompt-shield 91 · Aureluis-Ai 80 · takeover-check 49 · cors-hunter 57 · tlsgrade 37 · api-bola-scan 30 · jailbreak-harness 25 · mcp-vuln-scan 18 · bundle-secrets 17 · vulnledger 19 (API 12 + web 7) · bounty-recon-kit 11 · ClipForge 70 (50 unit + 20 self-test).</p>
     </details>
   </div>
 
@@ -177,10 +177,10 @@ test_verify_report</pre>
       <li class="flag-card glass tilt reveal" data-tilt>
         <div class="flag-head">
           <span class="flag-tag">SAST · secure code review</span>
-          <span class="flag-tests">124/124 tests · <a href="https://github.com/MrVempiree/fang-sast#demo" rel="noopener noreferrer">Demo ↗</a></span>
+          <span class="flag-tests">132/132 tests · <a href="https://github.com/MrVempiree/fang-sast#demo" rel="noopener noreferrer">Demo ↗</a></span>
         </div>
         <h3><a href="https://github.com/MrVempiree/fang-sast" rel="noopener noreferrer">fang-sast</a></h3>
-        <p>A fast, dependency-free way to catch common security flaws in Python and JavaScript/TypeScript before code review: a regex rule engine with string-literal-aware matching, secret detection with entropy heuristics, <code>.sastignore</code> and inline suppression, and CI exit codes for gating. <strong>Evidence:</strong> 124/124 tests passing on clean/vulnerable fixture pairs; CI green on Python 3.11/3.12. <strong>Limits:</strong> pattern-based only — no AST parsing, no data-flow analysis; not a replacement for Semgrep or Bandit.</p>
+        <p>A fast, dependency-free way to catch common security flaws in Python and JavaScript/TypeScript before code review: a regex rule engine with string-literal-aware matching, secret detection with entropy heuristics, <code>.sastignore</code> and inline suppression, and CI exit codes for gating. <strong>Evidence:</strong> 132/132 tests passing on clean/vulnerable fixture pairs; CI green on Python 3.11/3.12. <strong>Limits:</strong> pattern-based only — no AST parsing, no data-flow analysis; not a replacement for Semgrep or Bandit.</p>
         <a class="flag-link" href="https://github.com/MrVempiree/fang-sast" rel="noopener noreferrer">github.com/MrVempiree/fang-sast ↗</a>
       </li>
       <li class="flag-card glass tilt reveal" data-tilt>
@@ -204,10 +204,10 @@ test_verify_report</pre>
       <li class="flag-card glass tilt reveal" data-tilt>
         <div class="flag-head">
           <span class="flag-tag">CORS · browser trust</span>
-          <span class="flag-tests">51/51 tests on main · <a href="https://github.com/MrVempiree/cors-hunter#demo" rel="noopener noreferrer">Demo ↗</a></span>
+          <span class="flag-tests">57/57 tests on main · <a href="https://github.com/MrVempiree/cors-hunter#demo" rel="noopener noreferrer">Demo ↗</a></span>
         </div>
         <h3><a href="https://github.com/MrVempiree/cors-hunter" rel="noopener noreferrer">cors-hunter</a></h3>
-        <p>A CORS misconfiguration scanner for authorised web security testing. Seven targeted checks — arbitrary origin reflection, trusted <em>null</em> origins, wildcard-with-credentials, whole-subdomain trust, lookalike-domain trust, broken preflight handling and dynamic origin reflection without <em>Vary: Origin</em> — each finding explained with request/response evidence and a concrete fix. Terminal, JSON and Markdown reports, with CI-friendly exit codes. <strong>Evidence:</strong> 51/51 tests on main, including the merged fix for unreachable-target handling. <strong>Limits:</strong> no allowlist/scope-file flag — the operator's target list is the only scope control.</p>
+        <p>A CORS misconfiguration scanner for authorised web security testing. Seven targeted checks — arbitrary origin reflection, trusted <em>null</em> origins, wildcard-with-credentials, whole-subdomain trust, lookalike-domain trust, broken preflight handling and dynamic origin reflection without <em>Vary: Origin</em> — each finding explained with request/response evidence and a concrete fix. Terminal, JSON and Markdown reports, with CI-friendly exit codes. <strong>Evidence:</strong> 57/57 tests on main, including the merged fix for unreachable-target handling. <strong>Limits:</strong> no allowlist/scope-file flag — the operator's target list is the only scope control.</p>
         <a class="flag-link" href="https://github.com/MrVempiree/cors-hunter" rel="noopener noreferrer">github.com/MrVempiree/cors-hunter ↗</a>
       </li>
       <li class="flag-card glass tilt reveal" data-tilt>
@@ -222,10 +222,10 @@ test_verify_report</pre>
       <li class="flag-card glass tilt reveal" data-tilt>
         <div class="flag-head">
           <span class="flag-tag">LLM security · secondary</span>
-          <span class="flag-tests">83/83 tests · 42 probes · <a href="https://github.com/MrVempiree/prompt-shield#demo" rel="noopener noreferrer">Demo ↗</a></span>
+          <span class="flag-tests">91/91 tests · 42 probes · <a href="https://github.com/MrVempiree/prompt-shield#demo" rel="noopener noreferrer">Demo ↗</a></span>
         </div>
         <h3><a href="https://github.com/MrVempiree/prompt-shield" rel="noopener noreferrer">prompt-shield</a></h3>
-        <p>LLM apps leak system prompts, canary secrets and tool access through prompt injection — and teams need a CI-safe way to test for that before shipping. A zero-dependency Python toolkit with 42 probes across injection, canary-leak, data-exfiltration, tool-abuse and indirect/RAG injection categories, a heuristic classifier, severity-weighted risk scoring and a fix for every failure. <strong>Evidence:</strong> 83/83 tests passing; all 42 probes verified. <strong>Limits:</strong> the classifier is heuristic pattern matching, not a ground-truth judge; probes are CI-safe marker-word tests, not genuine adversarial red-teaming (that's jailbreak-harness's job).</p>
+        <p>LLM apps leak system prompts, canary secrets and tool access through prompt injection — and teams need a CI-safe way to test for that before shipping. A zero-dependency Python toolkit with 42 probes across injection, canary-leak, data-exfiltration, tool-abuse and indirect/RAG injection categories, a heuristic classifier, severity-weighted risk scoring and a fix for every failure. <strong>Evidence:</strong> 91/91 tests passing; all 42 probes verified. <strong>Limits:</strong> the classifier is heuristic pattern matching, not a ground-truth judge; probes are CI-safe marker-word tests, not genuine adversarial red-teaming (that's jailbreak-harness's job).</p>
         <a class="flag-link" href="https://github.com/MrVempiree/prompt-shield" rel="noopener noreferrer">github.com/MrVempiree/prompt-shield ↗</a>
       </li>
     </ul>
@@ -481,7 +481,7 @@ test_verify_report</pre>
       <a href="https://github.com/MrVempiree" rel="noopener noreferrer">GitHub</a> ·
       <a href="https://www.fiverr.com/mrvempiree" rel="noopener noreferrer">Fiverr</a>
     </p>
-    <p class="footer-fine">Open-source security tools, built in the open. No telemetry, no tracking, no accounts on this site. Updated 13 Dec 2026.</p>
+    <p class="footer-fine">Open-source security tools, built in the open. No telemetry, no tracking, no accounts on this site. Updated 15 Dec 2026.</p>
   </div>
 </footer>
 

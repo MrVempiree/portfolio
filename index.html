@@ -85,7 +85,7 @@
         <span class="stat-label">public repositories (38 of my own, plus 2 forks)</span>
       </li>
       <li class="stat glass">
-        <span class="stat-value"><span class="count" data-count="706">706</span></span>
+        <span class="stat-value"><span class="count" data-count="761">761</span></span>
         <span class="stat-label">automated tests passing across 14 of my own repos (flagship suites updated 15 Dec 2026)</span>
       </li>
       <li class="stat glass">
@@ -98,8 +98,8 @@
       </li>
     </ul>
     <details class="reveal" style="margin-top:18px;color:var(--muted);font-size:.92rem;line-height:1.6">
-      <summary style="cursor:pointer">The 706, itemised</summary>
-      <p style="margin-top:8px">fang-sast 132 · web-security-labs 70 · prompt-shield 91 · Aureluis-Ai 80 · takeover-check 49 · cors-hunter 57 · tlsgrade 37 · api-bola-scan 30 · jailbreak-harness 25 · mcp-vuln-scan 18 · bundle-secrets 17 · vulnledger 19 (API 12 + web 7) · bounty-recon-kit 11 · ClipForge 70 (50 unit + 20 self-test).</p>
+      <summary style="cursor:pointer">The 761, itemised</summary>
+      <p style="margin-top:8px">fang-sast 132 · web-security-labs 86 · prompt-shield 91 · Aureluis-Ai 80 · takeover-check 88 · cors-hunter 57 · tlsgrade 37 · api-bola-scan 30 · jailbreak-harness 25 · mcp-vuln-scan 18 · bundle-secrets 17 · vulnledger 19 (API 12 + web 7) · bounty-recon-kit 11 · ClipForge 70 (50 unit + 20 self-test).</p>
     </details>
   </div>
 
@@ -186,10 +186,10 @@ test_verify_report</pre>
       <li class="flag-card glass tilt reveal" data-tilt>
         <div class="flag-head">
           <span class="flag-tag">Web labs · XSS / SQLi / BAC</span>
-          <span class="flag-tests">70/70 tests · <a href="https://github.com/MrVempiree/web-security-labs#demo" rel="noopener noreferrer">Demo ↗</a></span>
+          <span class="flag-tests">86/86 tests · <a href="https://github.com/MrVempiree/web-security-labs#demo" rel="noopener noreferrer">Demo ↗</a></span>
         </div>
         <h3><a href="https://github.com/MrVempiree/web-security-labs" rel="noopener noreferrer">web-security-labs</a></h3>
-        <p>Reading about XSS, SQL injection and broken access control doesn't teach you to recognise them — you need to see the vulnerable code run and the fixed code behave differently. Each lab ships both implementations side by side, with walkthroughs showing both behaviours verbatim. <strong>Evidence:</strong> 70/70 tests passing in CI (Node 22/24, typecheck clean). <strong>Limits:</strong> three lab classes only — no SSRF, CSRF or auth labs; a teaching environment, not a production system.</p>
+        <p>Reading about XSS, SQL injection, broken access control and SSRF doesn't teach you to recognise them — you need to see the vulnerable code run and the fixed code behave differently. Each lab ships both implementations side by side, with walkthroughs showing both behaviours verbatim. <strong>Evidence:</strong> 86/86 tests passing in CI (Node 22/24, typecheck clean). <strong>Limits:</strong> four lab classes only — no CSRF or auth labs; SSRF lab uses an in-memory upstream (no real network, DNS rebinding not modelled); a teaching environment, not a production system.</p>
         <a class="flag-link" href="https://github.com/MrVempiree/web-security-labs" rel="noopener noreferrer">github.com/MrVempiree/web-security-labs ↗</a>
       </li>
       <li class="flag-card glass tilt reveal" data-tilt>
@@ -267,7 +267,7 @@ test_verify_report</pre>
     <ul class="mini-grid">
       <li class="mini-card glass reveal">
         <h4><a href="https://github.com/MrVempiree/takeover-check" rel="noopener noreferrer">takeover-check</a></h4>
-        <p>Subdomain takeover fingerprint checker — resolves CNAMEs, matches 15 well-known services, classifies every subdomain as vulnerable, claimed or unknown, always with the evidence that produced the verdict. 49/49 tests on main.</p>
+        <p>Subdomain takeover fingerprint checker — resolves CNAMEs, matches 25 well-known services, follows CNAME chains, guards against false positives, classifies every subdomain as vulnerable, claimed or unknown, always with the evidence that produced the verdict. 88/88 tests on main.</p>
         <span class="mini-meta">DNS · Takeover · GitHub ↗</span>
       </li>
       <li class="mini-card glass reveal">

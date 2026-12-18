@@ -1,7 +1,7 @@
 # Lavish Gangwar — Portfolio
 
-Personal portfolio site of **Lavish Gangwar** (VEMPIRE) — Junior
-Application Security Engineer based in India, open to remote work:
+Personal portfolio site of **Lavish Gangwar** (VEMPIRE) — Cybersecurity
+Researcher based in India, open to remote work:
 web & API security, Python security automation, LLM security secondary.
 
 Live site: https://mrvempiree.github.io/portfolio/
@@ -115,7 +115,7 @@ folder with any static file server.
 
 ## Contact
 
-Hiring for a Junior AppSec role, or need an authorised web/API
+Hiring for a Cybersecurity Researcher role, or need an authorised web/API
 assessment? Email is fastest: mrvempiree@gmail.com.
 
 - GitHub: https://github.com/MrVempiree

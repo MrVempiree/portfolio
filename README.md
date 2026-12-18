@@ -22,7 +22,7 @@ Live site: https://mrvempiree.github.io/portfolio/
   then reported privately to the owner with evidence, impact and a
   suggested fix. Authorised testing only. (No company names, no bounty
   amounts — private reports stay private.)
-- **40 public repositories** (38 of my own, plus 2 forks), account
+- **45 public repositories** (43 of my own, plus 2 forks), account
   created 29 May 2026.
 
 ## Flagship projects
@@ -51,9 +51,9 @@ clipping skill, 50 unit + 20 self-test checks).
 
 More on GitHub: https://github.com/MrVempiree?tab=repositories
 
-## New — December 2026
+## New tools — December 2026
 
-Five new tools, shipped December 2026:
+Ten new tools shipped in December 2026. First five:
 
 - [bundle-secrets](https://github.com/MrVempiree/bundle-secrets) — find
   hardcoded API secrets in shipped JavaScript bundles, and prove which
@@ -73,9 +73,7 @@ Five new tools, shipped December 2026:
   bug-bounty recon pipeline: subdomains, live hosts, tech detection and
   redirect-param discovery in one CLI. 11 tests.
 
-## New tools — December 2026
-
-Published 17 Dec 2026: [oauth-audit](https://github.com/MrVempiree/oauth-audit)
+Five more, published 17 Dec 2026: [oauth-audit](https://github.com/MrVempiree/oauth-audit)
 (OAuth2/OIDC misconfiguration, 65 tests) ·
 [graphql-audit](https://github.com/MrVempiree/graphql-audit) (GraphQL
 security, 45) · [bucket-hunter](https://github.com/MrVempiree/bucket-hunter)
@@ -123,9 +121,10 @@ assessment? Email is fastest: mrvempiree@gmail.com.
 - GitHub: https://github.com/MrVempiree
 - Portfolio: https://mrvempiree.github.io/portfolio/
 - Fiverr: https://www.fiverr.com/mrvempiree
+- Resume: [resume.pdf](resume.pdf)
 - Email: mrvempiree@gmail.com
 
-*Updated 17 Dec 2026. Test. Verify. Report.*
+*Updated 18 Dec 2026. Test. Verify. Report.*
 
 ## License
 

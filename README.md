@@ -2,7 +2,7 @@
 
 Personal portfolio site of **Lavish Gangwar** (VEMPIRE) — Cybersecurity
 Researcher based in India, open to remote work:
-web & API security, Python security automation, LLM security secondary.
+web & API security, Rust + Python security automation, LLM security secondary.
 
 Live site: https://mrvempiree.github.io/portfolio/
 
@@ -16,13 +16,13 @@ Live site: https://mrvempiree.github.io/portfolio/
   [PR #26 adding CVE-2023-6553](https://github.com/gravion-ux/wp-cve-hunter/pull/26)
   and [PR #27 adding Bricks CVE-2024-25600](https://github.com/gravion-ux/wp-cve-hunter/pull/27)
   to `gravion-ux/wp-cve-hunter` — open, not merged yet.
-- **1,213 automated tests passing across 20 of my own repos** — itemised
-  below; latest addition vempire-bot published 19 Dec 2026.
+- **794 automated tests passing across 20 of my own repos** — itemised
+  below; nine tools rebuilt in Rust, vempire-bot v0.5.0, 19 Dec 2026.
 - **Responsible disclosure as a habit:** findings are reproduced first,
   then reported privately to the owner with evidence, impact and a
-  suggested fix. Authorised testing only. (No company names, no bounty
-  amounts — private reports stay private.)
-- **46 public repositories** (44 of my own, plus 2 forks), account
+  suggested fix. Authorised testing only. Verified credits and fixes
+  are listed below; private report details stay private.
+- **36 public repositories** (34 of my own, plus 2 forks), account
   created 29 May 2026.
 
 ## Responsible disclosure credits & acknowledgements
@@ -49,23 +49,23 @@ Fixed or acknowledged by the vendor (no credit claimed):
 
 ## Flagship projects
 
-Six builds carry the portfolio: web/API security first, Python automation
-throughout, LLM security second. All six have a Demo section with actual
+Six builds carry the portfolio: web/API security first, Rust and Python
+automation throughout, LLM security second. All six have a Demo section with actual
 tool output (vulnledger's is illustrative — it is a tracker, not a
 scanner).
 
 | Project | What it does | Tests | Demo |
 |---|---|---:|---|
-| [fang-sast](https://github.com/MrVempiree/fang-sast) | Zero-dependency SAST-lite for Python & JS/TS — secrets, SQLi, XSS sinks, weak crypto, with evidence + fix per finding | 136/136 | [Demo](https://github.com/MrVempiree/fang-sast#demo) |
+| [fang-sast](https://github.com/MrVempiree/fang-sast) | Zero-dependency Rust SAST-lite for Python & JS/TS — secrets, SQLi, XSS sinks, weak crypto, with evidence + fix per finding | 12/12 | [Demo](https://github.com/MrVempiree/fang-sast#demo) |
 | [web-security-labs](https://github.com/MrVempiree/web-security-labs) | XSS, SQL injection, broken-access-control & SSRF labs — vulnerable and remediated code side by side, proven different by tests | 88/88 | [Demo](https://github.com/MrVempiree/web-security-labs#demo) |
 | [vulnledger](https://github.com/MrVempiree/vulnledger) | Self-hostable findings-management platform (Express + PostgreSQL + React) — import, triage, assign, sanitised export. A tracker, not a scanner | API 12/12 · web 7/7 | [Demo](https://github.com/MrVempiree/vulnledger#demo) |
-| [cors-hunter](https://github.com/MrVempiree/cors-hunter) | CORS misconfiguration scanner with correct browser semantics — reflected/null origins, wildcard-with-credentials, broken preflights | 69/69 | [Demo](https://github.com/MrVempiree/cors-hunter#demo) |
-| [api-bola-scan](https://github.com/MrVempiree/api-bola-scan) | API tester for BOLA/IDOR, broken auth, excessive data exposure & unbounded-list enumeration — safe, read-only, unauthenticated probes only | 43/43 | [Demo](https://github.com/MrVempiree/api-bola-scan#demo) |
+| [cors-hunter](https://github.com/MrVempiree/cors-hunter) | Rust CORS misconfiguration scanner with correct browser semantics — reflected/null origins, wildcard-with-credentials, broken preflights | 14/14 | [Demo](https://github.com/MrVempiree/cors-hunter#demo) |
+| [api-bola-scan](https://github.com/MrVempiree/api-bola-scan) | Rust API tester for BOLA/IDOR, broken auth, excessive data exposure & unbounded-list enumeration — safe, read-only, unauthenticated probes only | 15/15 | [Demo](https://github.com/MrVempiree/api-bola-scan#demo) |
 | [prompt-shield](https://github.com/MrVempiree/prompt-shield) | Prompt-injection & jailbreak testing for LLM apps — 42 probes, canary leak detection, graded report | 91/91 | [Demo](https://github.com/MrVempiree/prompt-shield#demo) |
 
 Supporting work:
 [takeover-check](https://github.com/MrVempiree/takeover-check)
-(subdomain-takeover checker, 25 services, 88/88 tests),
+(Rust subdomain-takeover checker, 25 services, 13/13 tests),
 [Aureluis-Ai](https://github.com/MrVempiree/Aureluis-Ai) (self-hosted
 Telegram AI assistant, TypeScript monorepo, 80/80 tests, CI green) and
 [ClipForge](https://github.com/MrVempiree/ClipForge) (AI-agent video
@@ -78,15 +78,16 @@ More on GitHub: https://github.com/MrVempiree?tab=repositories
 Eleven new tools shipped in December 2026. Latest first:
 
 - [vempire-bot](https://github.com/MrVempiree/vempire-bot) — security-first
-  GitHub automation bot: PR risk scan, issue triage, CI diagnosis and
-  community welcomes, running in GitHub Actions. 134 tests, CI green,
-  v0.3.0 release.
+  GitHub automation bot: PR risk scan, Qwen4 AI review, issue triage,
+  CI diagnosis, community welcomes and `/vempire` commands, running in
+  GitHub Actions. 188 tests, v0.5.0. Nine tools are now Rust-only in
+  their original repos (122 Rust tests total).
 
 Then five earlier tools:
 
 - [bundle-secrets](https://github.com/MrVempiree/bundle-secrets) — find
   hardcoded API secrets in shipped JavaScript bundles, and prove which
-  ones the app actually uses. 31 tests.
+  ones the app actually uses. Rust, 12 tests.
 - [mcp-vuln-scan](https://github.com/MrVempiree/mcp-vuln-scan) — live
   security scanner for MCP servers: prompt injection, tool poisoning,
   secret leaks and unsafe tools, tested against the running server.
@@ -102,24 +103,21 @@ Then five earlier tools:
   bug-bounty recon pipeline: subdomains, live hosts, tech detection and
   redirect-param discovery in one CLI. 11 tests.
 
-Five more, published 17 Dec 2026: [oauth-audit](https://github.com/MrVempiree/oauth-audit)
-(OAuth2/OIDC misconfiguration, 65 tests) ·
+Five more, published 17 Dec 2026 and four rebuilt in Rust
+19 Dec 2026 (cart-logic-scan stays Python): [oauth-audit](https://github.com/MrVempiree/oauth-audit)
+(OAuth2/OIDC misconfiguration, Rust, 14 tests) ·
 [graphql-audit](https://github.com/MrVempiree/graphql-audit) (GraphQL
-security, 45) · [bucket-hunter](https://github.com/MrVempiree/bucket-hunter)
-(cloud-storage exposure, 48) ·
+security, Rust, 14) · [bucket-hunter](https://github.com/MrVempiree/bucket-hunter)
+(cloud-storage exposure, Rust, 14) ·
 [cart-logic-scan](https://github.com/MrVempiree/cart-logic-scan) (e-commerce
 business-logic tampering, 45) ·
 [agent-shield](https://github.com/MrVempiree/agent-shield) (AI-agent / MCP
-tool abuse, 70).
+tool abuse, Rust, 14).
 
 ## The numbers, itemised
 
-1,213 tests passing across 20 of my own repos, latest addition
-vempire-bot published 19 Dec 2026: fang-sast 136, web-security-labs 88,
-prompt-shield 91, Aureluis-Ai 80, takeover-check 88, cors-hunter 69,
-tlsgrade 37, api-bola-scan 43, jailbreak-harness 25, mcp-vuln-scan 18,
-bundle-secrets 31, vulnledger 19 (API 12 + web 7), bounty-recon-kit 11,
-ClipForge 70 (50 unit + 20 self-test), oauth-audit 65, graphql-audit 45, bucket-hunter 48, cart-logic-scan 45, agent-shield 70, vempire-bot 134. If a number here ever disagrees
+794 tests passing across 20 of my own repos, recounted 19 Dec 2026
+after the Rust rebuild and repo cleanup: fang-sast 12, web-security-labs 88, prompt-shield 91, Aureluis-Ai 80, takeover-check 13, cors-hunter 14, tlsgrade 37, api-bola-scan 15, jailbreak-harness 25, mcp-vuln-scan 18, bundle-secrets 12, vulnledger 19 (API 12 + web 7), bounty-recon-kit 11, ClipForge 70 (50 unit + 20 self-test), oauth-audit 14, graphql-audit 14, bucket-hunter 14, cart-logic-scan 45, agent-shield 14, vempire-bot 188. If a number here ever disagrees
 with a repo README, the repo README wins and this page gets fixed.
 
 ## Skills
@@ -127,7 +125,7 @@ with a repo README, the repo README wins and this page gets fixed.
 - **Web & API security:** OWASP Top 10 / OWASP API risks, XSS, SQL
   injection, broken access control & BOLA/IDOR, CORS & browser trust
   flaws, subdomain takeover, JWT/crypto misuse, security headers
-- **Security automation:** Python (stdlib-first, zero-dependency where
+- **Security automation:** Rust and Python (stdlib-first, zero-dependency where
   possible), CI gates with `--fail-on` exit codes, JSON/Markdown
   reporting, offline fixtures with planted vulnerabilities — clean
   fixtures must stay unflagged

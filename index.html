@@ -10,7 +10,7 @@
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0a0b0f">
 <meta property="og:title" content="VEMPIRE — Lavish Gangwar">
-<meta property="og:description" content="Cybersecurity researcher. Web & API security, Python security automation — 1,213 tests across 20 repos. Test. Verify. Report.">
+<meta property="og:description" content="Cybersecurity researcher. Web & API security, Rust + Python security automation — 794 tests across 20 repos. Test. Verify. Report.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://mrvempiree.github.io/portfolio/">
 <meta property="og:site_name" content="VEMPIRE — Lavish Gangwar">
@@ -20,7 +20,7 @@
 <meta property="og:image:alt" content="VEMPIRE — Lavish Gangwar, Cybersecurity Researcher banner">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="VEMPIRE — Lavish Gangwar | Cybersecurity Researcher">
-<meta name="twitter:description" content="Cybersecurity researcher. Web & API security, Python security automation — 1,213 tests across 20 repos. Test. Verify. Report.">
+<meta name="twitter:description" content="Cybersecurity researcher. Web & API security, Rust + Python security automation — 794 tests across 20 repos. Test. Verify. Report.">
 <meta name="twitter:image" content="https://mrvempiree.github.io/portfolio/New%20premium%20banner.png">
 <meta name="author" content="Lavish Gangwar">
 <link rel="canonical" href="https://mrvempiree.github.io/portfolio/">
@@ -80,12 +80,12 @@
 
     <ul class="stats reveal" aria-label="Key numbers">
       <li class="stat glass">
-        <span class="stat-value"><span class="count" data-count="46">46</span></span>
-        <span class="stat-label">public repositories (44 of my own, plus 2 forks)</span>
+        <span class="stat-value"><span class="count" data-count="36">36</span></span>
+        <span class="stat-label">public repositories (34 of my own, plus 2 forks)</span>
       </li>
       <li class="stat glass">
-        <span class="stat-value"><span class="count" data-count="1213">1,213</span></span>
-        <span class="stat-label">automated tests passing across 20 of my own repos (latest: vempire-bot, 19 Dec 2026)</span>
+        <span class="stat-value"><span class="count" data-count="794">794</span></span>
+        <span class="stat-label">automated tests passing across 20 of my own repos (nine tools rebuilt in Rust, vempire-bot v0.5.0, 19 Dec 2026)</span>
       </li>
       <li class="stat glass">
         <span class="stat-value"><span class="count" data-count="1">1</span></span>
@@ -97,8 +97,8 @@
       </li>
     </ul>
     <details class="reveal" style="margin-top:18px;color:var(--muted);font-size:.92rem;line-height:1.6">
-      <summary style="cursor:pointer">The 1,213, itemised</summary>
-      <p style="margin-top:8px">fang-sast 136 · web-security-labs 88 · prompt-shield 91 · Aureluis-Ai 80 · takeover-check 88 · cors-hunter 69 · tlsgrade 37 · api-bola-scan 43 · jailbreak-harness 25 · mcp-vuln-scan 18 · bundle-secrets 31 · vulnledger 19 (API 12 + web 7) · bounty-recon-kit 11 · ClipForge 70 (50 unit + 20 self-test) · oauth-audit 65 · graphql-audit 45 · bucket-hunter 48 · cart-logic-scan 45 · agent-shield 70 · vempire-bot 134.</p>
+      <summary style="cursor:pointer">The 794, itemised</summary>
+      <p style="margin-top:8px">fang-sast 12 · web-security-labs 88 · prompt-shield 91 · Aureluis-Ai 80 · takeover-check 13 · cors-hunter 14 · tlsgrade 37 · api-bola-scan 15 · jailbreak-harness 25 · mcp-vuln-scan 18 · bundle-secrets 12 · vulnledger 19 (API 12 + web 7) · bounty-recon-kit 11 · ClipForge 70 (50 unit + 20 self-test) · oauth-audit 14 · graphql-audit 14 · bucket-hunter 14 · cart-logic-scan 45 · agent-shield 14 · vempire-bot 188.</p>
     </details>
   </div>
 
@@ -156,7 +156,7 @@ vempire — cybersecurity researcher, India (remote)
 $ ls toolkit/
 cors-hunter  takeover-check  web-security-labs  + more
 $ ./status --now
-[github] 46 public repos (44 own + 2 forks) — Pull Shark · Quickdraw · YOLO earned
+[github] 36 public repos (34 own + 2 forks) — Pull Shark · Quickdraw · YOLO earned
 $ echo $MODE
 test_verify_report</pre>
         </noscript>
@@ -170,16 +170,16 @@ test_verify_report</pre>
   <div class="wrap">
     <p class="section-tag reveal">// 02 — the toolkit</p>
     <h2 class="section-title reveal">Tools that <span class="red">prove it</span></h2>
-    <p class="section-lede reveal">Six flagship tools, chosen for the roles I'm aiming at — web and API security first, Python security automation throughout, LLM security second. Each one states the problem, the evidence, and its limits. Authorised use only, always.</p>
+    <p class="section-lede reveal">Six flagship tools, chosen for the roles I'm aiming at — web and API security first, Rust + Python security automation throughout, LLM security second. Each one states the problem, the evidence, and its limits. Authorised use only, always.</p>
 
     <ul class="flagship-grid">
       <li class="flag-card glass tilt reveal" data-tilt>
         <div class="flag-head">
           <span class="flag-tag">SAST · secure code review</span>
-          <span class="flag-tests">136/136 tests · <a href="https://github.com/MrVempiree/fang-sast#demo" rel="noopener noreferrer">Demo ↗</a></span>
+          <span class="flag-tests">12/12 tests · <a href="https://github.com/MrVempiree/fang-sast#demo" rel="noopener noreferrer">Demo ↗</a></span>
         </div>
         <h3><a href="https://github.com/MrVempiree/fang-sast" rel="noopener noreferrer">fang-sast</a></h3>
-        <p>A fast, dependency-free way to catch common security flaws in Python and JavaScript/TypeScript before code review: a regex rule engine with string-literal-aware matching, secret detection with entropy heuristics, <code>.sastignore</code> and inline suppression, and CI exit codes for gating. <strong>Evidence:</strong> 136/136 tests passing on clean/vulnerable fixture pairs; CI green on Python 3.11/3.12. <strong>Limits:</strong> pattern-based only — no AST parsing, no data-flow analysis; not a replacement for Semgrep or Bandit.</p>
+        <p>A fast, dependency-free Rust SAST-lite that catches common security flaws in Python and JavaScript/TypeScript before code review, with evidence and a fix per finding. <strong>Evidence:</strong> 12/12 tests passing. <strong>Limits:</strong> pattern-based only — no AST parsing, no data-flow analysis; not a replacement for Semgrep or Bandit.</p>
         <a class="flag-link" href="https://github.com/MrVempiree/fang-sast" rel="noopener noreferrer">github.com/MrVempiree/fang-sast ↗</a>
       </li>
       <li class="flag-card glass tilt reveal" data-tilt>
@@ -203,19 +203,19 @@ test_verify_report</pre>
       <li class="flag-card glass tilt reveal" data-tilt>
         <div class="flag-head">
           <span class="flag-tag">CORS · browser trust</span>
-          <span class="flag-tests">69/69 tests on main · <a href="https://github.com/MrVempiree/cors-hunter#demo" rel="noopener noreferrer">Demo ↗</a></span>
+          <span class="flag-tests">14/14 tests on main · <a href="https://github.com/MrVempiree/cors-hunter#demo" rel="noopener noreferrer">Demo ↗</a></span>
         </div>
         <h3><a href="https://github.com/MrVempiree/cors-hunter" rel="noopener noreferrer">cors-hunter</a></h3>
-        <p>A CORS misconfiguration scanner for authorised web security testing. Eight targeted checks — arbitrary origin reflection, trusted <em>null</em> origins, wildcard-with-credentials, whole-subdomain trust, lookalike-domain trust, broken preflight handling, dynamic origin reflection without <em>Vary: Origin</em> and duplicate <em>Access-Control-Allow-Origin</em> headers — each finding explained with request/response evidence and a concrete fix. Terminal, JSON and Markdown reports, with CI-friendly exit codes. <strong>Evidence:</strong> 69/69 tests on main, including the merged fix for unreachable-target handling. <strong>Limits:</strong> no allowlist/scope-file flag — the operator's target list is the only scope control.</p>
+        <p>A Rust CORS misconfiguration scanner for authorised web security testing. Eight targeted checks — arbitrary origin reflection, trusted <em>null</em> origins, wildcard-with-credentials, whole-subdomain trust, lookalike-domain trust, broken preflight handling, dynamic origin reflection without <em>Vary: Origin</em> and duplicate <em>Access-Control-Allow-Origin</em> headers — each finding explained with request/response evidence and a concrete fix. Terminal, JSON and Markdown reports, with CI-friendly exit codes. <strong>Evidence:</strong> 14/14 tests on main. <strong>Limits:</strong> no allowlist/scope-file flag — the operator's target list is the only scope control.</p>
         <a class="flag-link" href="https://github.com/MrVempiree/cors-hunter" rel="noopener noreferrer">github.com/MrVempiree/cors-hunter ↗</a>
       </li>
       <li class="flag-card glass tilt reveal" data-tilt>
         <div class="flag-head">
           <span class="flag-tag red">API security · BOLA / IDOR</span>
-          <span class="flag-tests">43/43 tests · <a href="https://github.com/MrVempiree/api-bola-scan#demo" rel="noopener noreferrer">Demo ↗</a></span>
+          <span class="flag-tests">15/15 tests · <a href="https://github.com/MrVempiree/api-bola-scan#demo" rel="noopener noreferrer">Demo ↗</a></span>
         </div>
         <h3><a href="https://github.com/MrVempiree/api-bola-scan" rel="noopener noreferrer">api-bola-scan</a></h3>
-        <p>Broken object-level authorization — one user's ID returning another user's data — is the OWASP API #1 risk, and testing for it should never risk mutating the target. A stdlib-only Python tester that probes with unauthenticated GET requests only, comparing responses across IDs to detect BOLA/IDOR, broken authentication, excessive data exposure and unbounded-list/pagination enumeration. <strong>Evidence:</strong> 43/43 tests passing against a local fixture API with planted vulnerabilities; the read-only design was verified in source. <strong>Limits:</strong> unauthenticated GET only — no authenticated BOLA, no JWT/session testing, no write-method testing.</p>
+        <p>Broken object-level authorization — one user's ID returning another user's data — is the OWASP API #1 risk, and testing for it should never risk mutating the target. A zero-dependency Rust tester that probes with unauthenticated GET requests only, comparing responses across IDs to detect BOLA/IDOR, broken authentication, excessive data exposure and unbounded-list/pagination enumeration. <strong>Evidence:</strong> 15/15 tests passing; the read-only design was verified in source. <strong>Limits:</strong> unauthenticated GET only — no authenticated BOLA, no JWT/session testing, no write-method testing.</p>
         <a class="flag-link" href="https://github.com/MrVempiree/api-bola-scan" rel="noopener noreferrer">github.com/MrVempiree/api-bola-scan ↗</a>
       </li>
       <li class="flag-card glass tilt reveal" data-tilt>
@@ -234,13 +234,13 @@ test_verify_report</pre>
     <ul class="mini-grid">
       <li class="mini-card glass reveal">
         <h4><a href="https://github.com/MrVempiree/vempire-bot" rel="noopener noreferrer">vempire-bot</a></h4>
-        <p>Security-first GitHub automation bot — PR risk scan, issue triage, CI diagnosis and community welcomes in GitHub Actions. CI green, v0.3.0 release.</p>
-        <span class="mini-meta">github-actions · automation · security · code-review · 134 tests</span>
+        <p>Security-first GitHub automation bot — PR risk scan, Qwen4 AI review, issue triage, CI diagnosis, community welcomes and /vempire commands in GitHub Actions. v0.5.0.</p>
+        <span class="mini-meta">github-actions · automation · security · code-review · 188 tests</span>
       </li>
       <li class="mini-card glass reveal">
         <h4><a href="https://github.com/MrVempiree/bundle-secrets" rel="noopener noreferrer">bundle-secrets</a></h4>
         <p>Find hardcoded API secrets in shipped JavaScript bundles — and prove which ones the app actually uses.</p>
-        <span class="mini-meta">javascript · security · secrets · appsec · scanner · 31 tests</span>
+        <span class="mini-meta">javascript · security · secrets · appsec · rust · scanner · 12 tests</span>
       </li>
       <li class="mini-card glass reveal">
         <h4><a href="https://github.com/MrVempiree/mcp-vuln-scan" rel="noopener noreferrer">mcp-vuln-scan</a></h4>
@@ -268,17 +268,17 @@ test_verify_report</pre>
       <li class="mini-card glass reveal">
         <h4><a href="https://github.com/MrVempiree/oauth-audit" rel="noopener noreferrer">oauth-audit</a></h4>
         <p>OAuth2/OIDC misconfiguration auditor — PKCE, state, redirect_uri and token-handling checks for authorised testing.</p>
-        <span class="mini-meta">oauth2 · oidc · appsec · scanner · 65 tests</span>
+        <span class="mini-meta">oauth2 · oidc · appsec · rust · scanner · 14 tests</span>
       </li>
       <li class="mini-card glass reveal">
         <h4><a href="https://github.com/MrVempiree/graphql-audit" rel="noopener noreferrer">graphql-audit</a></h4>
         <p>GraphQL security scanner — introspection, query depth/complexity, batching and field-suggestion exposure checks.</p>
-        <span class="mini-meta">graphql · api-security · appsec · scanner · 45 tests</span>
+        <span class="mini-meta">graphql · api-security · appsec · rust · scanner · 14 tests</span>
       </li>
       <li class="mini-card glass reveal">
         <h4><a href="https://github.com/MrVempiree/bucket-hunter" rel="noopener noreferrer">bucket-hunter</a></h4>
         <p>Cloud-storage exposure checker for S3, GCS and Azure Blob — safe read-only probes with evidence and fixes.</p>
-        <span class="mini-meta">cloud · s3 · gcs · azure · exposure · 48 tests</span>
+        <span class="mini-meta">cloud · s3 · gcs · azure · rust · exposure · 14 tests</span>
       </li>
       <li class="mini-card glass reveal">
         <h4><a href="https://github.com/MrVempiree/cart-logic-scan" rel="noopener noreferrer">cart-logic-scan</a></h4>
@@ -288,7 +288,7 @@ test_verify_report</pre>
       <li class="mini-card glass reveal">
         <h4><a href="https://github.com/MrVempiree/agent-shield" rel="noopener noreferrer">agent-shield</a></h4>
         <p>AI-agent / MCP tool-abuse tester — unsafe tools, prompt injection and permission-boundary checks.</p>
-        <span class="mini-meta">ai-agents · mcp · llm-security · red-teaming · 70 tests</span>
+        <span class="mini-meta">ai-agents · mcp · llm-security · rust · red-teaming · 14 tests</span>
       </li>
     </ul>
 
@@ -296,7 +296,7 @@ test_verify_report</pre>
     <ul class="mini-grid">
       <li class="mini-card glass reveal">
         <h4><a href="https://github.com/MrVempiree/takeover-check" rel="noopener noreferrer">takeover-check</a></h4>
-        <p>Subdomain takeover fingerprint checker — resolves CNAMEs, matches 25 well-known services, follows CNAME chains, guards against false positives, classifies every subdomain as vulnerable, claimed or unknown, always with the evidence that produced the verdict. 88/88 tests on main.</p>
+        <p>Subdomain takeover fingerprint checker — resolves CNAMEs, matches 25 well-known services, follows CNAME chains, guards against false positives, classifies every subdomain as vulnerable, claimed or unknown, always with the evidence that produced the verdict. 13/13 tests on main.</p>
         <span class="mini-meta">DNS · Takeover · GitHub ↗</span>
       </li>
       <li class="mini-card glass reveal">
@@ -310,11 +310,6 @@ test_verify_report</pre>
         <span class="mini-meta">AI · 80/80 tests · CI green · GitHub ↗</span>
       </li>
       <li class="mini-card glass reveal">
-        <h4><a href="https://mrvempiree.github.io/Vclipper/" rel="noopener noreferrer">Vclipper</a></h4>
-        <p>Browser video clipper &amp; editor with pet assistants and bring-your-own-API-key AI mode.</p>
-        <span class="mini-meta">Video · AI · Live demo ↗</span>
-      </li>
-      <li class="mini-card glass reveal">
         <h4><a href="https://mrvempiree.github.io/fang-scan/" rel="noopener noreferrer">fang-scan</a></h4>
         <p>Security headers checker — grades HTTP response headers A–F with concrete fixes.</p>
         <span class="mini-meta">Headers · OWASP · Live demo ↗</span>
@@ -325,44 +320,9 @@ test_verify_report</pre>
         <span class="mini-meta">Passwords · Privacy · Live demo ↗</span>
       </li>
       <li class="mini-card glass reveal">
-        <h4><a href="https://mrvempiree.github.io/bat-signal/" rel="noopener noreferrer">bat-signal</a></h4>
-        <p>Uptime and status dashboard with latency sparklines.</p>
-        <span class="mini-meta">Monitoring · Dashboard · Live demo ↗</span>
-      </li>
-      <li class="mini-card glass reveal">
-        <h4><a href="https://mrvempiree.github.io/shadow-qr/" rel="noopener noreferrer">shadow-qr</a></h4>
-        <p>QR code generator and decoder, entirely in the browser.</p>
-        <span class="mini-meta">QR · Security awareness · Live demo ↗</span>
-      </li>
-      <li class="mini-card glass reveal">
         <h4><a href="https://mrvempiree.github.io/nightcrawl/" rel="noopener noreferrer">nightcrawl</a></h4>
         <p>Recon checklist planner for authorised testing, with progress tracking and export.</p>
         <span class="mini-meta">Recon · Bug bounty · Live demo ↗</span>
-      </li>
-      <li class="mini-card glass reveal">
-        <h4><a href="https://mrvempiree.github.io/vamp-vault/" rel="noopener noreferrer">vamp-vault</a></h4>
-        <p>Encrypted notes vault — AES-GCM with a passphrase, nothing leaves the browser.</p>
-        <span class="mini-meta">Encryption · Notes · Live demo ↗</span>
-      </li>
-      <li class="mini-card glass reveal">
-        <h4><a href="https://mrvempiree.github.io/moonlit-md/" rel="noopener noreferrer">moonlit-md</a></h4>
-        <p>Markdown editor with safe live preview and HTML export.</p>
-        <span class="mini-meta">Markdown · Writing · Live demo ↗</span>
-      </li>
-      <li class="mini-card glass reveal">
-        <h4><a href="https://mrvempiree.github.io/bloodline/" rel="noopener noreferrer">bloodline</a></h4>
-        <p>GitHub profile stats card generator with shareable cards.</p>
-        <span class="mini-meta">GitHub API · Cards · Live demo ↗</span>
-      </li>
-      <li class="mini-card glass reveal">
-        <h4><a href="https://mrvempiree.github.io/crypt-cipher/" rel="noopener noreferrer">crypt-cipher</a></h4>
-        <p>Cipher playground — Caesar, Vigenère, Base64, hex, ROT13 and frequency analysis.</p>
-        <span class="mini-meta">Cryptography · Live demo ↗</span>
-      </li>
-      <li class="mini-card glass reveal">
-        <h4><a href="https://mrvempiree.github.io/vamp-pomodoro/" rel="noopener noreferrer">vamp-pomodoro</a></h4>
-        <p>Night-theme focus timer with session stats and a task list.</p>
-        <span class="mini-meta">Productivity · Timer · Live demo ↗</span>
       </li>
       <li class="mini-card glass reveal">
         <h4><a href="https://github.com/MrVempiree/crimson-recon" rel="noopener noreferrer">crimson-recon</a></h4>
@@ -370,19 +330,9 @@ test_verify_report</pre>
         <span class="mini-meta">Red team · Recon · GitHub ↗</span>
       </li>
       <li class="mini-card glass reveal">
-        <h4><a href="https://github.com/MrVempiree/nightnotes" rel="noopener noreferrer">nightnotes</a></h4>
-        <p>Full-stack notes app with a dark Vempire interface.</p>
-        <span class="mini-meta">Full-stack · Notes · GitHub ↗</span>
-      </li>
-      <li class="mini-card glass reveal">
         <h4><a href="https://github.com/MrVempiree/fang-bounty" rel="noopener noreferrer">fang-bounty</a></h4>
         <p>Bug-bounty workflow toolkit for organising hunts, evidence and reports.</p>
         <span class="mini-meta">Bug bounty · Workflow · GitHub ↗</span>
-      </li>
-      <li class="mini-card glass reveal">
-        <h4><a href="https://github.com/MrVempiree/vamp-bot" rel="noopener noreferrer">vamp-bot</a></h4>
-        <p>Chat-bot framework for building modular bot commands and handlers.</p>
-        <span class="mini-meta">Bot developer · Framework · GitHub ↗</span>
       </li>
       <li class="mini-card glass reveal">
         <h4><a href="https://github.com/MrVempiree/fang-jwt" rel="noopener noreferrer">fang-jwt</a></h4>
@@ -406,7 +356,7 @@ test_verify_report</pre>
       </li>
       <li class="mini-card glass mini-more reveal">
         <h4><a href="https://github.com/MrVempiree?tab=repositories" rel="noopener noreferrer">All repositories</a></h4>
-        <p>Forty-four public repositories of my own (plus two forks) — scanners, labs, browser tools and experiments, all open source on GitHub.</p>
+        <p>Thirty-four public repositories of my own (plus two forks) — scanners, labs, browser tools and experiments, all open source on GitHub.</p>
         <span class="mini-meta">Browse all repositories ↗</span>
       </li>
     </ul>

@@ -116,7 +116,7 @@ tool abuse, Rust, 14).
 
 ## The numbers, itemised
 
-805 tests passing across 20 of my own repos, recounted 19 Dec 2026
+805 tests passing across 20 of my own repos, recounted 20 Dec 2026
 after the Rust rebuild and repo cleanup: fang-sast 12, web-security-labs 88, prompt-shield 95, Aureluis-Ai 80, takeover-check 13, cors-hunter 14, tlsgrade 37, api-bola-scan 15, jailbreak-harness 25, mcp-vuln-scan 18, bundle-secrets 12, vulnledger 19 (API 12 + web 7), bounty-recon-kit 11, ClipForge 70 (50 unit + 20 self-test), oauth-audit 14, graphql-audit 14, bucket-hunter 14, cart-logic-scan 45, agent-shield 14, vempire-bot 195. If a number here ever disagrees
 with a repo README, the repo README wins and this page gets fixed.
 

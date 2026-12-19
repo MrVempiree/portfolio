@@ -16,7 +16,7 @@ Live site: https://mrvempiree.github.io/portfolio/
   [PR #26 adding CVE-2023-6553](https://github.com/gravion-ux/wp-cve-hunter/pull/26)
   and [PR #27 adding Bricks CVE-2024-25600](https://github.com/gravion-ux/wp-cve-hunter/pull/27)
   to `gravion-ux/wp-cve-hunter` — open, not merged yet.
-- **1,195 automated tests passing across 20 of my own repos** — itemised
+- **1,213 automated tests passing across 20 of my own repos** — itemised
   below; latest addition vempire-bot published 19 Dec 2026.
 - **Responsible disclosure as a habit:** findings are reproduced first,
   then reported privately to the owner with evidence, impact and a
@@ -34,10 +34,10 @@ scanner).
 
 | Project | What it does | Tests | Demo |
 |---|---|---:|---|
-| [fang-sast](https://github.com/MrVempiree/fang-sast) | Zero-dependency SAST-lite for Python & JS/TS — secrets, SQLi, XSS sinks, weak crypto, with evidence + fix per finding | 132/132 | [Demo](https://github.com/MrVempiree/fang-sast#demo) |
-| [web-security-labs](https://github.com/MrVempiree/web-security-labs) | XSS, SQL injection, broken-access-control & SSRF labs — vulnerable and remediated code side by side, proven different by tests | 86/86 | [Demo](https://github.com/MrVempiree/web-security-labs#demo) |
+| [fang-sast](https://github.com/MrVempiree/fang-sast) | Zero-dependency SAST-lite for Python & JS/TS — secrets, SQLi, XSS sinks, weak crypto, with evidence + fix per finding | 136/136 | [Demo](https://github.com/MrVempiree/fang-sast#demo) |
+| [web-security-labs](https://github.com/MrVempiree/web-security-labs) | XSS, SQL injection, broken-access-control & SSRF labs — vulnerable and remediated code side by side, proven different by tests | 88/88 | [Demo](https://github.com/MrVempiree/web-security-labs#demo) |
 | [vulnledger](https://github.com/MrVempiree/vulnledger) | Self-hostable findings-management platform (Express + PostgreSQL + React) — import, triage, assign, sanitised export. A tracker, not a scanner | API 12/12 · web 7/7 | [Demo](https://github.com/MrVempiree/vulnledger#demo) |
-| [cors-hunter](https://github.com/MrVempiree/cors-hunter) | CORS misconfiguration scanner with correct browser semantics — reflected/null origins, wildcard-with-credentials, broken preflights | 57/57 | [Demo](https://github.com/MrVempiree/cors-hunter#demo) |
+| [cors-hunter](https://github.com/MrVempiree/cors-hunter) | CORS misconfiguration scanner with correct browser semantics — reflected/null origins, wildcard-with-credentials, broken preflights | 69/69 | [Demo](https://github.com/MrVempiree/cors-hunter#demo) |
 | [api-bola-scan](https://github.com/MrVempiree/api-bola-scan) | API tester for BOLA/IDOR, broken auth, excessive data exposure & unbounded-list enumeration — safe, read-only, unauthenticated probes only | 43/43 | [Demo](https://github.com/MrVempiree/api-bola-scan#demo) |
 | [prompt-shield](https://github.com/MrVempiree/prompt-shield) | Prompt-injection & jailbreak testing for LLM apps — 42 probes, canary leak detection, graded report | 91/91 | [Demo](https://github.com/MrVempiree/prompt-shield#demo) |
 
@@ -92,9 +92,9 @@ tool abuse, 70).
 
 ## The numbers, itemised
 
-1,195 tests passing across 20 of my own repos, latest addition
-vempire-bot published 19 Dec 2026: fang-sast 132, web-security-labs 86,
-prompt-shield 91, Aureluis-Ai 80, takeover-check 88, cors-hunter 57,
+1,213 tests passing across 20 of my own repos, latest addition
+vempire-bot published 19 Dec 2026: fang-sast 136, web-security-labs 88,
+prompt-shield 91, Aureluis-Ai 80, takeover-check 88, cors-hunter 69,
 tlsgrade 37, api-bola-scan 43, jailbreak-harness 25, mcp-vuln-scan 18,
 bundle-secrets 31, vulnledger 19 (API 12 + web 7), bounty-recon-kit 11,
 ClipForge 70 (50 unit + 20 self-test), oauth-audit 65, graphql-audit 45, bucket-hunter 48, cart-logic-scan 45, agent-shield 70, vempire-bot 134. If a number here ever disagrees

@@ -16,7 +16,7 @@ Live site: https://mrvempiree.github.io/portfolio/
   [PR #26 adding CVE-2023-6553](https://github.com/gravion-ux/wp-cve-hunter/pull/26)
   and [PR #27 adding Bricks CVE-2024-25600](https://github.com/gravion-ux/wp-cve-hunter/pull/27)
   to `gravion-ux/wp-cve-hunter` — open, not merged yet.
-- **1,173 automated tests passing across 20 of my own repos** — itemised
+- **1,195 automated tests passing across 20 of my own repos** — itemised
   below; latest addition vempire-bot published 19 Dec 2026.
 - **Responsible disclosure as a habit:** findings are reproduced first,
   then reported privately to the owner with evidence, impact and a
@@ -57,8 +57,8 @@ Eleven new tools shipped in December 2026. Latest first:
 
 - [vempire-bot](https://github.com/MrVempiree/vempire-bot) — security-first
   GitHub automation bot: PR risk scan, issue triage, CI diagnosis and
-  community welcomes, running in GitHub Actions. 112 tests, CI green,
-  v0.2.0 release.
+  community welcomes, running in GitHub Actions. 134 tests, CI green,
+  v0.3.0 release.
 
 Then five earlier tools:
 
@@ -92,12 +92,12 @@ tool abuse, 70).
 
 ## The numbers, itemised
 
-1,173 tests passing across 20 of my own repos, latest addition
+1,195 tests passing across 20 of my own repos, latest addition
 vempire-bot published 19 Dec 2026: fang-sast 132, web-security-labs 86,
 prompt-shield 91, Aureluis-Ai 80, takeover-check 88, cors-hunter 57,
 tlsgrade 37, api-bola-scan 43, jailbreak-harness 25, mcp-vuln-scan 18,
 bundle-secrets 31, vulnledger 19 (API 12 + web 7), bounty-recon-kit 11,
-ClipForge 70 (50 unit + 20 self-test), oauth-audit 65, graphql-audit 45, bucket-hunter 48, cart-logic-scan 45, agent-shield 70, vempire-bot 112. If a number here ever disagrees
+ClipForge 70 (50 unit + 20 self-test), oauth-audit 65, graphql-audit 45, bucket-hunter 48, cart-logic-scan 45, agent-shield 70, vempire-bot 134. If a number here ever disagrees
 with a repo README, the repo README wins and this page gets fixed.
 
 ## Skills

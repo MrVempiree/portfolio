@@ -150,7 +150,7 @@ assessment? Email is fastest: mrvempiree@gmail.com.
 - GitHub: https://github.com/MrVempiree
 - Portfolio: https://mrvempiree.github.io/portfolio/
 - Fiverr: https://www.fiverr.com/mrvempiree
-- Resume: [resume.pdf](resume.pdf)
+- Resume: [resume.html](resume.html)
 - Email: mrvempiree@gmail.com
 
 *Updated 19 Dec 2026. Test. Verify. Report.*

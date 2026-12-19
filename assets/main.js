@@ -22,7 +22,9 @@
       var open = nav.classList.toggle("open");
       toggle.setAttribute("aria-expanded", open ? "true" : "false");
     });
-    nav.addEventListener("click", function (e) {
+    document.addEventListener("keydown",function(e){if(e.key==="Escape"&&nav.classList.contains("open")){nav.classList.remove("open");toggle.setAttribute("aria-expanded","false");toggle.focus();}});
+  document.addEventListener("click",function(e){if(nav.classList.contains("open")&&!nav.contains(e.target)&&e.target!==toggle&&!toggle.contains(e.target)){nav.classList.remove("open");toggle.setAttribute("aria-expanded","false");}});
+  nav.addEventListener("click", function (e) {
       if (e.target.tagName === "A") {
         nav.classList.remove("open");
         toggle.setAttribute("aria-expanded", "false");
@@ -106,7 +108,7 @@
     "$ ls toolkit/",
     "cors-hunter  takeover-check  web-security-labs  + more",
     "$ ./status --now",
-    "[github] 40 public repos (38 own + 2 forks) — Pull Shark · Quickdraw · YOLO",
+    "[github] 46 public repos (44 own + 2 forks) — Pull Shark · Quickdraw · YOLO",
     "$ echo $MODE",
     "test_verify_report"
   ];
@@ -114,7 +116,7 @@
     var html = "";
     done.forEach(function (line) { html += escapeLine(line) + "\n"; });
     if (current !== null) html += escapeLine(current) + '<span class="tp">▌</span>';
-    term.innerHTML = html;
+    term.innerHTML = html; if(current===null){term.removeAttribute("aria-hidden");}
   }
   function escapeLine(line) {
     var esc = line.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");

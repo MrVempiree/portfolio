@@ -25,6 +25,28 @@ Live site: https://mrvempiree.github.io/portfolio/
 - **46 public repositories** (44 of my own, plus 2 forks), account
   created 29 May 2026.
 
+## Responsible disclosure credits & acknowledgements
+
+Recognition granted:
+
+- **Catalogic** — confirmed a valid Medium-severity finding; advisory
+  credit confirmed under the name Lavish Gangwar once the fix is live.
+- **Events Manager** — confirmed finding recognised with a scoreboard
+  point and listing.
+- **TourConnect** — report resolved as Done, payment processed.
+- **MedicarePro** — reflected-XSS report rewarded with $100.
+
+Fixed or acknowledged by the vendor (no credit claimed):
+
+- **Paytm** — open-redirect fix implemented by Paytm Security and
+  re-tested/validated by me.
+- **Systeo** — issue confirmed fixed, with thanks from the team.
+- **DaySmart** — reported reflected XSS fixed and closed as resolved.
+- **Corussoft** — issue fixed, exposed secrets rotated.
+- **Lutice** — exposed test page disabled after my report.
+- **HipermerCode (facilpyme.es)** — thanked for the report; to be
+  considered in future security reviews.
+
 ## Flagship projects
 
 Six builds carry the portfolio: web/API security first, Python automation

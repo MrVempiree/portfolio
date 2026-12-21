@@ -20,32 +20,30 @@ Live site: https://mrvempiree.github.io/portfolio/
   below; nine tools rebuilt in Rust, vempire-bot v0.6.0, 20 Dec 2026.
 - **Responsible disclosure as a habit:** findings are reproduced first,
   then reported privately to the owner with evidence, impact and a
-  suggested fix. Authorised testing only. Verified credits and fixes
-  are listed below; private report details stay private.
+  suggested fix. Authorised testing only. Recognition is listed below; private report details stay private.
 - **36 public repositories** (34 of my own, plus 2 forks), account
   created 29 May 2026.
 
-## Responsible disclosure credits & acknowledgements
+## Recognition
 
-Recognition granted:
+- **Paytm — Certificate of Appreciation** (BBCERT #1000000223,
+  21 December 2026), presented to Lavish Gangwar "for their efforts in
+  responsible security vulnerability disclosure", signed by the Paytm
+  Security Team.
+- **TourConnect — written acknowledgement** (7 December 2026):
+  "TourConnect thanks Lavish Gangwar, independent security researcher,
+  for a responsible disclosure. The report was clear and complete...
+  our team confirmed the issue and deployed a fix to production within
+  two days... We appreciate this work, as it's helped us protect our
+  customers and our platform." — Trinh Huynh, Director of Product and
+  Operations, TourConnect.
+- **Dozens of valid Medium, High and Critical vulnerabilities** found
+  and responsibly reported across web applications, APIs and WordPress
+  plugins (as of 21 December 2026).
+- **HackerOne** — researcher account
+  [@mrvempire](https://hackerone.com/mrvempire); reports submitted
+  through HackerOne Vulnerability Disclosure Programs and under review.
 
-- **Catalogic** — confirmed a valid Medium-severity finding; advisory
-  credit confirmed under the name Lavish Gangwar once the fix is live.
-- **Events Manager** — confirmed finding recognised with a scoreboard
-  point and listing.
-- **TourConnect** — report resolved as Done, payment processed.
-- **MedicarePro** — reflected-XSS report rewarded with $100.
-
-Fixed or acknowledged by the vendor (no credit claimed):
-
-- **Paytm** — open-redirect fix implemented by Paytm Security and
-  re-tested/validated by me.
-- **Systeo** — issue confirmed fixed, with thanks from the team.
-- **DaySmart** — reported reflected XSS fixed and closed as resolved.
-- **Corussoft** — issue fixed, exposed secrets rotated.
-- **Lutice** — exposed test page disabled after my report.
-- **HipermerCode (facilpyme.es)** — thanked for the report; to be
-  considered in future security reviews.
 
 ## Flagship projects
 

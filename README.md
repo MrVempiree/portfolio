@@ -21,7 +21,7 @@ Live site: https://mrvempiree.github.io/portfolio/
 - **Responsible disclosure as a habit:** findings are reproduced first,
   then reported privately to the owner with evidence, impact and a
   suggested fix. Authorised testing only. Recognition is listed below; private report details stay private.
-- **36 public repositories** (34 of my own, plus 2 forks), account
+- **38 public repositories** (35 of my own, plus 3 forks), account
   created 29 May 2026.
 
 ## Recognition
@@ -73,7 +73,12 @@ More on GitHub: https://github.com/MrVempiree?tab=repositories
 
 ## New tools — December 2026
 
-Eleven new tools shipped in December 2026. Latest first:
+Twelve new tools shipped in December 2026. Latest first:
+
+- [blanc-agent](https://github.com/MrVempiree/blanc-agent) — personal AI
+  agent: any-model API with fallback, 10 specialist sub-agents,
+  bug-bounty workflow, connectors, voice call and memory.
+  Published 21 Dec 2026.
 
 - [vempire-bot](https://github.com/MrVempiree/vempire-bot) — security-first
   GitHub automation bot: PR risk scan, Qwen4 AI review, issue triage,
@@ -149,7 +154,7 @@ assessment? Email is fastest: mrvempiree@gmail.com.
 - Resume: [resume.html](resume.html)
 - Email: mrvempiree@gmail.com
 
-*Updated 20 Dec 2026. Test. Verify. Report.*
+*Updated 21 Dec 2026. Test. Verify. Report.*
 
 ## License
 

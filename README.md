@@ -20,30 +20,20 @@ Live site: https://mrvempiree.github.io/portfolio/
   below; nine tools rebuilt in Rust, vempire-bot v0.7.0, 22 Dec 2026.
 - **Responsible disclosure as a habit:** findings are reproduced first,
   then reported privately to the owner with evidence, impact and a
-  suggested fix. Authorised testing only. Recognition is listed below; private report details stay private.
+  suggested fix. Authorised testing only. Vendor credits are listed below; private report details stay private.
 - **40 public repositories** (35 of my own, plus 5 forks), account
   created 29 May 2026.
 
-## Recognition
+## Vendor credits — 5 changelog credits
 
-- **Paytm — Certificate of Appreciation** (BBCERT #1000000223,
-  21 December 2026), presented to Lavish Gangwar "for their efforts in
-  responsible security vulnerability disclosure", signed by the Paytm
-  Security Team.
-- **TourConnect — written acknowledgement** (7 December 2026):
-  "TourConnect thanks Lavish Gangwar, independent security researcher,
-  for a responsible disclosure. The report was clear and complete...
-  our team confirmed the issue and deployed a fix to production within
-  two days... We appreciate this work, as it's helped us protect our
-  customers and our platform." — Trinh Huynh, Director of Product and
-  Operations, TourConnect.
-- **Dozens of valid Medium, High and Critical vulnerabilities** found
-  and responsibly reported across web applications, APIs and WordPress
-  plugins (as of 22 December 2026).
-- **HackerOne** — researcher account
-  [@mrvempire](https://hackerone.com/mrvempire); reports submitted
-  through HackerOne Vulnerability Disclosure Programs and under review.
+Paytm certificate first; each changelog credit below names Lavish Gangwar in the vendor's own changelog — click and check:
 
+1. Paytm — Certificate of Appreciation, 21 December 2026
+2. [Presentero 1.4.3](https://wordpress.org/plugins/presentero-gift-cards-for-woocommerce/) — gift card created without payment on Cash on Delivery orders, fixed 22 December 2026
+3. [Events Manager 7.8](https://wp-events-plugin.com/blog/2026/12/01/7-8-and-3-13/) — authorization bypass affecting deletion of repeating events, 1 December 2026
+4. [Events Manager 7.9](https://wp-events-plugin.com/blog/2026/12/04/7-9-and-3-14/) — information disclosure of password-protected locations, 4 December 2026
+5. [Events Manager 7.9](https://wp-events-plugin.com/blog/2026/12/04/7-9-and-3-14/) — access control issue with repeating event dates, 4 December 2026
+6. [Events Manager 7.9](https://wp-events-plugin.com/blog/2026/12/04/7-9-and-3-14/) — authorization bypass deleting repeating events, 4 December 2026
 
 ## Flagship projects
 

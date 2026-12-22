@@ -16,12 +16,12 @@ Live site: https://mrvempiree.github.io/portfolio/
   [PR #26 adding CVE-2023-6553](https://github.com/gravion-ux/wp-cve-hunter/pull/26)
   and [PR #27 adding Bricks CVE-2024-25600](https://github.com/gravion-ux/wp-cve-hunter/pull/27)
   to `gravion-ux/wp-cve-hunter` — open, not merged yet.
-- **805 automated tests passing across 20 of my own repos** — itemised
-  below; nine tools rebuilt in Rust, vempire-bot v0.6.0, 20 Dec 2026.
+- **1,308 automated tests passing across 21 of my own repos** — itemised
+  below; nine tools rebuilt in Rust, vempire-bot v0.7.0, 22 Dec 2026.
 - **Responsible disclosure as a habit:** findings are reproduced first,
   then reported privately to the owner with evidence, impact and a
   suggested fix. Authorised testing only. Recognition is listed below; private report details stay private.
-- **38 public repositories** (35 of my own, plus 3 forks), account
+- **40 public repositories** (35 of my own, plus 5 forks), account
   created 29 May 2026.
 
 ## Recognition
@@ -39,7 +39,7 @@ Live site: https://mrvempiree.github.io/portfolio/
   Operations, TourConnect.
 - **Dozens of valid Medium, High and Critical vulnerabilities** found
   and responsibly reported across web applications, APIs and WordPress
-  plugins (as of 21 December 2026).
+  plugins (as of 22 December 2026).
 - **HackerOne** — researcher account
   [@mrvempire](https://hackerone.com/mrvempire); reports submitted
   through HackerOne Vulnerability Disclosure Programs and under review.
@@ -83,7 +83,7 @@ Twelve new tools shipped in December 2026. Latest first:
 - [vempire-bot](https://github.com/MrVempiree/vempire-bot) — security-first
   GitHub automation bot: PR risk scan, Qwen4 AI review, issue triage,
   CI diagnosis, community welcomes and `/vempire` commands, running in
-  GitHub Actions. 195 tests, v0.6.0. Nine tools are now Rust-only in
+  GitHub Actions. 252 tests, v0.7.0. Nine tools are now Rust-only in
   their original repos (122 Rust tests total).
 
 Then five earlier tools:
@@ -119,8 +119,8 @@ tool abuse, Rust, 14).
 
 ## The numbers, itemised
 
-805 tests passing across 20 of my own repos, recounted 20 Dec 2026
-after the Rust rebuild and repo cleanup: fang-sast 12, web-security-labs 88, prompt-shield 95, Aureluis-Ai 80, takeover-check 13, cors-hunter 14, tlsgrade 37, api-bola-scan 15, jailbreak-harness 25, mcp-vuln-scan 18, bundle-secrets 12, vulnledger 19 (API 12 + web 7), bounty-recon-kit 11, ClipForge 70 (50 unit + 20 self-test), oauth-audit 14, graphql-audit 14, bucket-hunter 14, cart-logic-scan 45, agent-shield 14, vempire-bot 195. If a number here ever disagrees
+1,308 tests passing across 21 of my own repos, recounted 22 Dec 2026
+after the Rust rebuild and repo cleanup: fang-sast 12, web-security-labs 88, prompt-shield 95, Aureluis-Ai 80, takeover-check 13, cors-hunter 14, tlsgrade 37, api-bola-scan 15, jailbreak-harness 25, mcp-vuln-scan 18, bundle-secrets 16, vulnledger 19 (API 12 + web 7), bounty-recon-kit 11, ClipForge 70 (50 unit + 20 self-test), oauth-audit 14, graphql-audit 14, bucket-hunter 14, cart-logic-scan 45, agent-shield 14, vempire-bot 252, blanc-agent 442. If a number here ever disagrees
 with a repo README, the repo README wins and this page gets fixed.
 
 ## Skills
@@ -154,7 +154,7 @@ assessment? Email is fastest: mrvempiree@gmail.com.
 - Resume: [resume.html](resume.html)
 - Email: mrvempiree@gmail.com
 
-*Updated 21 Dec 2026. Test. Verify. Report.*
+*Updated 22 Dec 2026. Test. Verify. Report.*
 
 ## License
 

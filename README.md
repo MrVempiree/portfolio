@@ -90,7 +90,7 @@ Then five earlier tools:
 
 - [bundle-secrets](https://github.com/MrVempiree/bundle-secrets) — find
   hardcoded API secrets in shipped JavaScript bundles, and prove which
-  ones the app actually uses. Rust, 12 tests.
+  ones the app actually uses. Rust, 16 tests.
 - [mcp-vuln-scan](https://github.com/MrVempiree/mcp-vuln-scan) — live
   security scanner for MCP servers: prompt injection, tool poisoning,
   secret leaks and unsafe tools, tested against the running server.

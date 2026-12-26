@@ -16,12 +16,12 @@ Live site: https://mrvempiree.github.io/portfolio/
   [PR #26 adding CVE-2023-6553](https://github.com/gravion-ux/wp-cve-hunter/pull/26)
   and [PR #27 adding Bricks CVE-2024-25600](https://github.com/gravion-ux/wp-cve-hunter/pull/27)
   to `gravion-ux/wp-cve-hunter` — open, not merged yet.
-- **1,308 automated tests passing across 21 of my own repos** — itemised
+- **1,139 automated tests passing across 21 of my own repos** — itemised
   below; nine tools rebuilt in Rust, vempire-bot v0.7.0, 22 Dec 2026.
 - **Responsible disclosure as a habit:** findings are reproduced first,
   then reported privately to the owner with evidence, impact and a
   suggested fix. Authorised testing only. Vendor credits are listed below; private report details stay private.
-- **40 public repositories** (35 of my own, plus 5 forks), account
+- **42 public repositories** (37 of my own, plus 5 forks), 40 stars on my own repos, account
   created 29 May 2026.
 
 ## Vendor credits — 1 changelog credit
@@ -63,7 +63,7 @@ Twelve new tools shipped in December 2026. Latest first:
 
 - [blanc-agent](https://github.com/MrVempiree/blanc-agent) — personal AI
   agent: any-model API with fallback, 10 specialist sub-agents,
-  bug-bounty workflow, connectors, voice call and memory.
+  bug-bounty workflow, connectors, memory — fully terminal-based, no web UI.
   Published 21 Dec 2026.
 
 - [vempire-bot](https://github.com/MrVempiree/vempire-bot) — security-first
@@ -105,8 +105,8 @@ tool abuse, Rust, 14).
 
 ## The numbers, itemised
 
-1,308 tests passing across 21 of my own repos, recounted 22 Dec 2026
-after the Rust rebuild and repo cleanup: fang-sast 12, web-security-labs 88, prompt-shield 95, Aureluis-Ai 80, takeover-check 13, cors-hunter 14, tlsgrade 37, api-bola-scan 15, jailbreak-harness 25, mcp-vuln-scan 18, bundle-secrets 16, vulnledger 19 (API 12 + web 7), bounty-recon-kit 11, ClipForge 70 (50 unit + 20 self-test), oauth-audit 14, graphql-audit 14, bucket-hunter 14, cart-logic-scan 45, agent-shield 14, vempire-bot 252, blanc-agent 442. If a number here ever disagrees
+1,139 tests passing across 21 of my own repos, recounted 26 Dec 2026
+after the Rust rebuild and repo cleanup: fang-sast 12, web-security-labs 88, prompt-shield 95, Aureluis-Ai 80, takeover-check 13, cors-hunter 14, tlsgrade 37, api-bola-scan 15, jailbreak-harness 25, mcp-vuln-scan 18, bundle-secrets 16, vulnledger 19 (API 12 + web 7), bounty-recon-kit 11, ClipForge 70 (50 unit + 20 self-test), oauth-audit 14, graphql-audit 14, bucket-hunter 14, cart-logic-scan 45, agent-shield 14, vempire-bot 252, blanc-agent 267. If a number here ever disagrees
 with a repo README, the repo README wins and this page gets fixed.
 
 ## Skills

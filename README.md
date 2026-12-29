@@ -21,7 +21,7 @@ Live site: https://mrvempiree.github.io/portfolio/
 - **Responsible disclosure as a habit:** findings are reproduced first,
   then reported privately to the owner with evidence, impact and a
   suggested fix. Authorised testing only. Vendor credits are listed below; private report details stay private.
-- **42 public repositories** (37 of my own, plus 5 forks), 41 stars on my own repos, account
+- **41 public repositories** (37 of my own, plus 4 forks), 41 stars on my own repos, account
   created 29 May 2026.
 
 ## Vendor credits — 16 vendor credits + Paytm certificate

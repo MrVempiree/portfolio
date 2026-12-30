@@ -24,7 +24,7 @@ Live site: https://mrvempiree.github.io/portfolio/
 - **41 public repositories** (37 of my own, plus 4 forks), 41 stars on my own repos, account
   created 29 May 2026.
 
-## Vendor credits — 19 vendor credits + Paytm certificate
+## Vendor credits — 20 vendor credits + Paytm certificate
 
 Paytm certificate first; each credit below names Lavish Gangwar in the vendor's own changelog or GitHub Security Advisory — click and check:
 
@@ -49,6 +49,7 @@ Paytm certificate first; each credit below names Lavish Gangwar in the vendor's 
 18. [Re Gallery 1.20.30](https://wordpress.org/plugins/regallery/#developers) — REST API access to non-public and password-protected galleries restricted to authorized users, and capability and publish-status checks enforced when creating galleries via AJAX, fixed 29 December 2026
 19. [Event Tickets with Ticket Scanner 3.6.2](https://wordpress.org/plugins/event-tickets-with-ticket-scanner/#developers) — congress section password attempt limit now locks after five wrong attempts, fixed 29 December 2026
 20. [Vollstart Appointment Desk 1.1.2](https://wordpress.org/plugins/vollstart-appointment-desk/#developers) — cockpit access now requires a cockpit-scoped token, fixed 29 December 2026
+21. [Registration Form for WooCommerce 1.1.7](https://wordpress.org/plugins/registration-form-for-woocommerce/#developers) — security fixes reported by Lavish Gangwar, fixed 22 December 2026
 
 Full proof list: [Security credits and proof](https://mrvempiree.github.io/portfolio/credits.html)
 

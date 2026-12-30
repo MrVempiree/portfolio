@@ -24,7 +24,7 @@ Live site: https://mrvempiree.github.io/portfolio/
 - **41 public repositories** (37 of my own, plus 4 forks), 41 stars on my own repos, account
   created 29 May 2026.
 
-## Vendor credits — 16 vendor credits + Paytm certificate
+## Vendor credits — 19 vendor credits + Paytm certificate
 
 Paytm certificate first; each credit below names Lavish Gangwar in the vendor's own changelog or GitHub Security Advisory — click and check:
 
@@ -45,6 +45,10 @@ Paytm certificate first; each credit below names Lavish Gangwar in the vendor's 
 15. [HT Contact Form 2.11.2](https://wordpress.org/plugins/ht-contactform/#developers) — file upload fields now enforce allowed file types, maximum file size and file count on the server, fixed 20 December 2026
 16. [CubeCart 6.8.8 — GHSA-86gf-px33-jc6x](https://github.com/cubecart/v6/security/advisories/GHSA-86gf-px33-jc6x) — gift-certificate / limited-coupon double-spend via pending orders, fixed 28 December 2026, advisory credit Lavish Gangwar
 17. [CubeCart 6.8.8 — GHSA-r986-7rrg-373m](https://github.com/cubecart/v6/security/advisories/GHSA-r986-7rrg-373m) — coupon-per-customer limit never recorded, unlimited coupon reuse, fixed 28 December 2026, advisory credit Lavish Gangwar
+
+18. [Re Gallery 1.20.30](https://wordpress.org/plugins/regallery/#developers) — REST API access to non-public and password-protected galleries restricted to authorized users, and capability and publish-status checks enforced when creating galleries via AJAX, fixed 29 December 2026
+19. [Event Tickets with Ticket Scanner 3.6.2](https://wordpress.org/plugins/event-tickets-with-ticket-scanner/#developers) — congress section password attempt limit now locks after five wrong attempts, fixed 29 December 2026
+20. [Vollstart Appointment Desk 1.1.2](https://wordpress.org/plugins/vollstart-appointment-desk/#developers) — cockpit access now requires a cockpit-scoped token, fixed 29 December 2026
 
 Full proof list: [Security credits and proof](https://mrvempiree.github.io/portfolio/credits.html)
 

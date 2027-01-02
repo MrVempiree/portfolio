@@ -24,7 +24,7 @@ Live site: https://mrvempiree.github.io/portfolio/
 - **41 public repositories** (37 of my own, plus 4 forks), 41 stars on my own repos, account
   created 29 May 2026.
 
-## Vendor credits — 26 vendor credits + Paytm certificate
+## Vendor credits — 28 vendor credits + Paytm certificate
 
 Paytm certificate first; each credit below names Lavish Gangwar in the vendor's own changelog or GitHub Security Advisory — click and check:
 
@@ -56,6 +56,8 @@ Paytm certificate first; each credit below names Lavish Gangwar in the vendor's 
 25. [UserCraft Membership 1.2.6](https://wordpress.org/plugins/usercraft-membership/#developers) — restricted posts and pages no longer expose their content or excerpts through the REST API, feeds, excerpts or search, fixed 31 December 2026
 26. [WPSchoolPress 2.3.0](https://wordpress.org/plugins/wpschoolpress/#developers) — security issue responsibly reported by Lavish Gangwar, fixed 1 January 2027
 27. [Deposet 1.1.6](https://wordpress.org/plugins/deposet/#developers) — login and user-role deposit restrictions are now enforced on add to cart and at checkout, fixed in 1.1.6
+28. [Pricing Table – Block 2.1.8](https://wordpress.org/plugins/b-pricing-table/#developers) — security issue reported by Lavish Gangwar, fixed in 2.1.8
+29. [Invite Anyone 1.4.11](https://wordpress.org/plugins/invite-anyone/) — improved permission checks when inviting and uninviting group members via AJAX, discovered and privately reported by Lavish Gangwar, fixed in 1.4.11
 
 Full proof list: [Security credits and proof](https://mrvempiree.github.io/portfolio/credits.html)
 

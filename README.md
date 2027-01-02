@@ -24,7 +24,7 @@ Live site: https://mrvempiree.github.io/portfolio/
 - **41 public repositories** (37 of my own, plus 4 forks), 41 stars on my own repos, account
   created 29 May 2026.
 
-## Vendor credits — 24 vendor credits + Paytm certificate
+## Vendor credits — 26 vendor credits + Paytm certificate
 
 Paytm certificate first; each credit below names Lavish Gangwar in the vendor's own changelog or GitHub Security Advisory — click and check:
 
@@ -54,6 +54,8 @@ Paytm certificate first; each credit below names Lavish Gangwar in the vendor's 
 23. [Appointment Booking Calendar 1.4.15](https://wordpress.org/plugins/appointment-booking-calendar/#developers) — server-side validation for time-slot availability, booking quantities and pricing improved
 24. [Bookyzo – Booking & Appointments 1.0.4](https://wordpress.org/plugins/bookyzo/#developers) — a new customer account now shows bookings only after its email address is confirmed, fixed 28 December 2026
 25. [UserCraft Membership 1.2.6](https://wordpress.org/plugins/usercraft-membership/#developers) — restricted posts and pages no longer expose their content or excerpts through the REST API, feeds, excerpts or search, fixed 31 December 2026
+26. [WPSchoolPress 2.3.0](https://wordpress.org/plugins/wpschoolpress/#developers) — security issue responsibly reported by Lavish Gangwar, fixed 1 January 2027
+27. [Deposet 1.1.6](https://wordpress.org/plugins/deposet/#developers) — login and user-role deposit restrictions are now enforced on add to cart and at checkout, fixed in 1.1.6
 
 Full proof list: [Security credits and proof](https://mrvempiree.github.io/portfolio/credits.html)
 
